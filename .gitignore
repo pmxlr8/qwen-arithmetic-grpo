@@ -1,0 +1,10 @@
+data/
+train_output/
+comparison_output/
+replay/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+.env
+*.log

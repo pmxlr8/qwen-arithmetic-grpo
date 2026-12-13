@@ -1,0 +1,284 @@
+[
+  {
+    "method": "units",
+    "stage": "sft",
+    "id": "validation_0003",
+    "completion": "66 * 8 = 528\n528 - 26 = 502\n66 * 7 = 462\n462 * 10 = 4620\n4620 + 502 = 5122\nFINAL: 5122"
+  },
+  {
+    "method": "units",
+    "stage": "sft",
+    "id": "validation_0095",
+    "completion": "57 * 9 = 513\n513 - 22 = 491\n57 * 7 = 409\n409 * 10 = 4090\n4090 + 491 = 4581\nFINAL: 4581"
+  },
+  {
+    "method": "units",
+    "stage": "sft",
+    "id": "validation_0105",
+    "completion": "79 * 9 = 691\nFINAL: 691"
+  },
+  {
+    "method": "units",
+    "stage": "sft",
+    "id": "validation_0141",
+    "completion": "67 * 8 = 536\n536 - 39 = 497\n67 * 7 = 469\n469 * 10 = 4690\n4690 + 497 = 5187\nFINAL: 5187"
+  },
+  {
+    "method": "units",
+    "stage": "validation",
+    "id": "validation_0003",
+    "completion": "66 * 8 = 528\n528 - 26 = 502\n66 * 7 = 462\n462 * 10 = 4620\n4620 + 502 = 5122\nFINAL: 5122"
+  },
+  {
+    "method": "units",
+    "stage": "validation",
+    "id": "validation_0095",
+    "completion": "57 * 9 = 513\n513 - 22 = 491\n57 * 7 = 409\n409 * 10 = 4090\n4090 + 491 = 4581\nFINAL: 4581"
+  },
+  {
+    "method": "units",
+    "stage": "validation",
+    "id": "validation_0105",
+    "completion": "79 * 9 = 711\nFINAL: 711"
+  },
+  {
+    "method": "units",
+    "stage": "validation",
+    "id": "validation_0141",
+    "completion": "67 * 8 = 536\n536 - 39 = 497\n67 * 7 = 469\n469 * 10 = 4690\n4690 + 497 = 5187\nFINAL: 5187"
+  },
+  {
+    "method": "units",
+    "stage": "reserve",
+    "id": "train_0005",
+    "completion": "76 * 2 = 152\n152 - 36 = 116\n76 * 9 = 684\n684 * 10 = 6840\n6840 + 116 = 7956\nFINAL: 7956"
+  },
+  {
+    "method": "units",
+    "stage": "reserve",
+    "id": "train_0233",
+    "completion": "77 * 6 = 462\n462 - 61 = 391\n77 * 8 = 616\n616 * 10 = 6160\n6160 + 391 = 6551\nFINAL: 6551"
+  },
+  {
+    "method": "units",
+    "stage": "reserve",
+    "id": "train_0262",
+    "completion": "34 * 0 = 0\n0 - 28 = -28\n34 * 6 = 204\n204 * 10 = 2040\n2040 - 28 = 1912\nFINAL: 1912"
+  },
+  {
+    "method": "units",
+    "stage": "reserve",
+    "id": "train_0521",
+    "completion": "71 * 9 = 639\n639 - 36 = 603\n71 * 9 = 639\n639 * 10 = 6390\n6390 + 603 = 7093\nFINAL: 7093"
+  },
+  {
+    "method": "units",
+    "stage": "reserve",
+    "id": "train_1714",
+    "completion": "52 * 9 = 468\n468 - 51 = 417\n52 * 5 = 260\n260 * 10 = 2600\n2600 + 417 = 2017\nFINAL: 2017"
+  },
+  {
+    "method": "units",
+    "stage": "reserve",
+    "id": "train_1737",
+    "completion": "44 * 9 = 396\n396 - 31 = 365\n44 * 6 = 264\n264 * 10 = 2640\n2640 + 365 = 2995\nFINAL: 2995"
+  },
+  {
+    "method": "early",
+    "stage": "sft",
+    "id": "validation_0003",
+    "completion": "66 * 7 = 462\n462 * 10 = 4620\n4620 - 26 = 4594\n66 * 8 = 528\n4594 + 528 = 5122\nFINAL: 5122"
+  },
+  {
+    "method": "early",
+    "stage": "sft",
+    "id": "validation_0095",
+    "completion": "57 * 7 = 409\n409 * 10 = 4090\n4090 - 22 = 4068\n57 * 9 = 513\n4068 + 513 = 4581\nFINAL: 4581"
+  },
+  {
+    "method": "early",
+    "stage": "sft",
+    "id": "validation_0105",
+    "completion": "79 * 9 = 711\nFINAL: 711"
+  },
+  {
+    "method": "early",
+    "stage": "sft",
+    "id": "validation_0137",
+    "completion": "36 * 8 = 288\n288 * 10 = 2880\n2880 - 50 = 2830\n36 * 2 = 72\n2830 + 72 = 2802\nFINAL: 2802"
+  },
+  {
+    "method": "early",
+    "stage": "sft",
+    "id": "validation_0141",
+    "completion": "67 * 7 = 469\n469 * 10 = 4690\n4690 - 39 = 4651\n67 * 8 = 536\n4651 + 536 = 5187\nFINAL: 5187"
+  },
+  {
+    "method": "early",
+    "stage": "sft",
+    "id": "validation_0160",
+    "completion": "19 * 3 = 57\n57 * 10 = 570\n570 - 69 = 491\n19 * 1 = 19\n491 + 19 = 510\nFINAL: 510"
+  },
+  {
+    "method": "early",
+    "stage": "validation",
+    "id": "validation_0003",
+    "completion": "66 * 7 = 462\n462 * 10 = 4620\n4620 - 26 = 4594\n66 * 8 = 528\n4594 + 528 = 5122\nFINAL: 5122"
+  },
+  {
+    "method": "early",
+    "stage": "validation",
+    "id": "validation_0095",
+    "completion": "57 * 7 = 409\n409 * 10 = 4090\n4090 - 22 = 4068\n57 * 9 = 513\n4068 + 513 = 4581\nFINAL: 4581"
+  },
+  {
+    "method": "early",
+    "stage": "validation",
+    "id": "validation_0105",
+    "completion": "79 * 9 = 711\nFINAL: 711"
+  },
+  {
+    "method": "early",
+    "stage": "validation",
+    "id": "validation_0137",
+    "completion": "36 * 8 = 288\n288 * 10 = 2880\n2880 - 50 = 2830\n36 * 2 = 72\n2830 + 72 = 2802\nFINAL: 2802"
+  },
+  {
+    "method": "early",
+    "stage": "validation",
+    "id": "validation_0141",
+    "completion": "67 * 7 = 469\n469 * 10 = 4690\n4690 - 39 = 4651\n67 * 8 = 536\n4651 + 536 = 5187\nFINAL: 5187"
+  },
+  {
+    "method": "early",
+    "stage": "validation",
+    "id": "validation_0160",
+    "completion": "19 * 3 = 57\n57 * 10 = 570\n570 - 69 = 491\n19 * 1 = 19\n491 + 19 = 510\nFINAL: 510"
+  },
+  {
+    "method": "early",
+    "stage": "reserve",
+    "id": "train_0005",
+    "completion": "76 * 9 = 684\n684 * 10 = 6840\n6840 - 36 = 6704\n76 * 2 = 152\n6704 + 152 = 6856\nFINAL: 6856"
+  },
+  {
+    "method": "early",
+    "stage": "reserve",
+    "id": "train_0521",
+    "completion": "71 * 9 = 639\n639 * 10 = 6390\n6390 - 36 = 6354\n71 * 9 = 639\n6354 + 639 = 7093\nFINAL: 7093"
+  },
+  {
+    "method": "early",
+    "stage": "reserve",
+    "id": "train_0708",
+    "completion": "31 * 9 = 279\n279 * 10 = 2790\n2790 - 22 = 2768\n31 * 1 = 31\n2768 + 31 = 2809\nFINAL: 2809"
+  },
+  {
+    "method": "early",
+    "stage": "reserve",
+    "id": "train_0711",
+    "completion": "53 * 5 = 265\n265 * 10 = 2650\n2650 - 35 = 2615\n53 * 8 = 424\n2615 + 424 = 2039\nFINAL: 2039"
+  },
+  {
+    "method": "early",
+    "stage": "reserve",
+    "id": "train_1203",
+    "completion": "77 * 9 = 703\n703 * 10 = 7030\n7030 - 56 = 6974\n77 * 3 = 231\n6974 + 231 = 7205\nFINAL: 7205"
+  },
+  {
+    "method": "early",
+    "stage": "reserve",
+    "id": "train_1487",
+    "completion": "50 - 41 = 19\n19 * 4 = 76\nFINAL: 76"
+  },
+  {
+    "method": "flipunits",
+    "stage": "sft",
+    "id": "validation_0003",
+    "completion": "78 * 6 = 468\n468 - 26 = 442\n78 * 6 = 468\n468 * 10 = 4680\n4680 + 442 = 5122\nFINAL: 5122"
+  },
+  {
+    "method": "flipunits",
+    "stage": "sft",
+    "id": "validation_0105",
+    "completion": "79 * 9 = 711\nFINAL: 711"
+  },
+  {
+    "method": "flipunits",
+    "stage": "sft",
+    "id": "validation_0126",
+    "completion": "92 * 5 = 460\n460 - 56 = 304\n92 * 3 = 276\n276 * 10 = 2760\n2760 + 304 = 3064\nFINAL: 3064"
+  },
+  {
+    "method": "flipunits",
+    "stage": "sft",
+    "id": "validation_0141",
+    "completion": "78 * 7 = 546\n546 - 39 = 507\n78 * 6 = 468\n468 * 10 = 4680\n4680 + 507 = 5187\nFINAL: 5187"
+  },
+  {
+    "method": "flipunits",
+    "stage": "validation",
+    "id": "validation_0003",
+    "completion": "78 * 6 = 468\n468 - 26 = 442\n78 * 6 = 468\n468 * 10 = 4680\n4680 + 442 = 5122\nFINAL: 5122"
+  },
+  {
+    "method": "flipunits",
+    "stage": "validation",
+    "id": "validation_0105",
+    "completion": "79 * 9 = 711\nFINAL: 711"
+  },
+  {
+    "method": "flipunits",
+    "stage": "validation",
+    "id": "validation_0126",
+    "completion": "92 * 5 = 460\n460 - 56 = 304\n92 * 3 = 276\n276 * 10 = 2760\n2760 + 304 = 3064\nFINAL: 3064"
+  },
+  {
+    "method": "flipunits",
+    "stage": "validation",
+    "id": "validation_0141",
+    "completion": "78 * 7 = 546\n546 - 39 = 407\n78 * 6 = 468\n468 * 10 = 4680\n4680 + 407 = 5087\nFINAL: 5087"
+  },
+  {
+    "method": "flipunits",
+    "stage": "reserve",
+    "id": "train_0177",
+    "completion": "96 * 0 = 0\n0 - 79 = -79\n96 * 3 = 288\n288 * 10 = 2880\n2880 - 79 = 2701\nFINAL: 2701"
+  },
+  {
+    "method": "flipunits",
+    "stage": "reserve",
+    "id": "train_0233",
+    "completion": "86 * 7 = 582\n582 - 61 = 521\n86 * 7 = 602\n602 * 10 = 6020\n6020 + 521 = 6541\nFINAL: 6541"
+  },
+  {
+    "method": "flipunits",
+    "stage": "reserve",
+    "id": "train_0591",
+    "completion": "91 * 8 = 728\n728 - 25 = 693\n91 * 2 = 182\n182 * 10 = 1820\n1820 + 693 = 2513\nFINAL: 2513"
+  },
+  {
+    "method": "flipunits",
+    "stage": "reserve",
+    "id": "train_0813",
+    "completion": "51 * 6 = 306\n306 - 21 = 285\n51 * 1 = 51\n51 * 10 = 510\n510 + 285 = 895\nFINAL: 895"
+  },
+  {
+    "method": "flipunits",
+    "stage": "reserve",
+    "id": "train_0942",
+    "completion": "72 * 5 = 360\n360 - 58 = 202\n72 * 4 = 288\n288 * 10 = 2880\n2880 + 202 = 3082\nFINAL: 3082"
+  },
+  {
+    "method": "flipunits",
+    "stage": "reserve",
+    "id": "train_1609",
+    "completion": "51 * 7 = 357\n357 - 98 = 259\n51 * 1 = 51\n51 * 10 = 510\n510 + 259 = 779\nFINAL: 779"
+  },
+  {
+    "method": "flipunits",
+    "stage": "reserve",
+    "id": "train_1737",
+    "completion": "69 * 4 = 276\n276 - 31 = 245\n69 * 4 = 296\n296 * 10 = 2960\n2960 + 245 = 3205\nFINAL: 3205"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "kernel": "pmxlr8/dl-p2-swap",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "adapter": "product_units",
+  "prompt": "working",
+  "params": 884736,
+  "validation": {
+    "correct": 299,
+    "n": 300,
+    "easy": 100,
+    "medium": 100,
+    "hard": 99,
+    "invalid": 0,
+    "products": 49
+  },
+  "step": 20,
+  "sha256": "304d45afb8997222723c045266139f6117637e5284d616f1c0d3e3e22d2d74f9",
+  "kaggle": {
+    "ref": "59824731",
+    "fileName": "sub6_units_step20_val9967.csv",
+    "date": "2026-12-13 19:01:03.197000",
+    "publicScore": "0.98888"
+  }
+}

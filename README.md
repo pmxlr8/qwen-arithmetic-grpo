@@ -1,0 +1,91 @@
+# Teaching a small language model to do arithmetic
+
+NYU Deep Learning, Fall 2026 · Project 2 · Team pm_xlr8
+
+Our two selected entries both scored **0.98888** (178/180) on the public portion of the [class competition](https://www.kaggle.com/competitions/nyu-dl-f26-project-2). They were trained and scored independently.
+
+| Final | Kaggle ID | Checkpoint | Predictions | Run record | Fresh verification |
+|---|---:|---|---|---|---|
+| Units | 59824731 | [Step 20](adapter/) | [CSV](submission.csv) | [Metadata](run.json) | `bash replay.sh` |
+| Early | 59801624 | [Step 90](early/adapter/) | [CSV](early/submission.csv) | [Metadata](early/run.json) | `bash replay_early.sh` |
+
+Both use the identical [inference script](src/predict.py) and fixed `working` prompt. The [executed notebook](verification.ipynb) reproduces the report's comparisons and [training curves](figures/reward.png) from archived outputs.
+
+## Reproduce both submissions
+
+Start at the repository root on one NVIDIA Tesla T4 with CUDA-enabled PyTorch. The model loader needs network access to Qwen/Qwen2.5-0.5B-Instruct or a populated Hugging Face cache. Copy the unmodified course files into `data/train.csv`, `data/validation.csv` and `data/test.csv`. Leave the originals in that directory. They are excluded from version control.
+
+```bash
+python -m pip install -r requirements.txt
+python -c "import torch; assert torch.cuda.is_available(); print(torch.cuda.get_device_name())"
+bash replay.sh
+bash replay_early.sh
+```
+
+Each script loads the corresponding included adapter for validation and test inference, prints the parameter count and validation accuracy by difficulty, and compares the new test CSV byte for byte with the scored file. Replay writes to `replay/` and makes no Kaggle submission. Each script sets **`--prompt working`** explicitly. Running the prediction script with its default prompt changes the experiment. Use the same GPU type, batch size of 50, precision and library versions to minimize numerical differences.
+
+The [executed notebook](verification.ipynb) is a separate check using saved outputs. It counts LoRA parameters from the checkpoint, verifies the 600 test IDs and file hash, re-parses validation completions, checks the baselines and reserved questions, plots training curves and shows a success and a failure. It scores the saved SFT predictions row by row and checks them against the training logs. To rerun these checks on CPU, install Jupyter and Matplotlib in the notebook environment and open the notebook from this directory.
+
+```bash
+python -m pip install jupyter 'matplotlib>=3.7'
+jupyter notebook verification.ipynb
+```
+
+## Validation and training
+
+Each difficulty has 100 questions. Times are the recorded training stages on a single Tesla T4, including GRPO evaluation callbacks. They exclude queuing, model loading and separate prediction jobs.
+
+| Model | Correct / 300 | Easy | Medium | Hard | Trainable | Training min |
+|---|---:|---:|---:|---:|---:|---:|
+| Frozen, starter prompt | 140 | 95 | 42 | 3 | 0 | — |
+| Starter GRPO | 141 | 96 | 43 | 2 | 540,672 | 4.41 |
+| Units, supervised only | 298 | 100 | 99 | 99 | 884,736 | 3.79 |
+| **Units, supervised + GRPO** | **299** | **100** | **100** | **99** | **884,736** | **14.17** |
+| FlipUnits, supervised only | 299 | 100 | 100 | 99 | 884,736 | 3.78 |
+| FlipUnits, supervised + GRPO | 298 | 100 | 100 | 98 | 884,736 | 13.99 |
+| Early, supervised only | 297 | 100 | 100 | 97 | 884,736 | 4.21 |
+| Early, supervised + GRPO | 297 | 100 | 100 | 97 | 884,736 | 16.93 |
+
+The starter pair uses the supplied script and its 64-token limit. Several settings change between that baseline and Units. To isolate the additional effect of GRPO within Units, compare the third and fourth rows. The net change was one more correct medium answer. GRPO cost about 10.38 extra minutes. On FlipUnits the net change was one fewer correct hard answer. These small differences come from one seed.
+
+### Training commands
+
+Run any of these independently after environment setup. The original `adapter/` and `submission.csv` remain unchanged.
+
+```bash
+bash baseline.sh   # frozen model and supplied 150-step GRPO run, seed 42
+bash train.sh      # Units, seed 71
+bash control.sh    # FlipUnits, seed 71
+bash train_early.sh # Early, seed 71
+```
+
+Baseline results go to `comparison_output/`. The other scripts save SFT metrics in `train_output/warm_<method>/stats.json`, select a GRPO checkpoint under `train_output/product_<method>/best_adapter/` and evaluate the new model. A new stochastic training run can select a different checkpoint. To generate a separate CSV with the newly trained Units model, run
+
+```bash
+python src/predict.py --prompt working --adapter train_output/product_units/best_adapter --data data/test.csv --out train_output/new_units.csv
+```
+
+### Units and FlipUnits
+
+1. Freeze Qwen2.5-0.5B-Instruct. Fit rank-8 LoRA with alpha 16 on query, value and output projections. Reserve 200 of the 1,800 original training questions using seed 2513. Both methods use the same remaining 1,600 for optimization.
+2. Teach short worked responses on the supplied training rows. The [training formatter](src/train_working.py) computes intermediate steps inside a response and uses the original answer for its final line. For a two-digit product followed by subtraction, Units splits the right factor, subtracts from the ones product and adds the scaled tens product. FlipUnits changes just the factor being split. Both use the same fixed prompt. Train for two epochs, learning rate 0.0001, batch 16, microbatch 4, with three copies of each long product per epoch.
+3. Run 100 steps of GRPO, group size 8, batch 16, temperature 1.25, 10 warmup steps and a cosine schedule with peak learning rate 0.000012 and zero KL coefficient. Long products have weight 9. The supplied reward gives 1 for a correct answer, 0.1 for a well-formatted wrong answer and 0 for invalid formatting. If every sampled answer gets the same reward, the group contributes no relative reward signal.
+4. Evaluate every 20 steps. Require a GRPO update, choose by validation accuracy, use fitted training product accuracy to break ties and keep the earlier step on an exact tie. Both runs selected step 20. Units scored 194/200 on the reserve (94/100 long products) and FlipUnits scored 193/200 (93/100). These 200 examples helped compare methods, so they also count as development data.
+5. At inference the model gets one fixed zero-shot prompt and generates once, greedily, for up to 128 tokens. The unchanged [course parser](src/reward.py) extracts the final integer. The response formatter runs only during supervised training. No calculator, answer lookup or postprocessing corrects predictions.
+
+### Early and the second final
+
+Early moves the subtraction to the tens product before adding the ones product. Its SFT settings match Units. Its GRPO run uses 120 steps, temperature 1.15, a peak learning rate of 0.000015 and evaluations every 30 updates. It kept step 90. Early also solved 194/200 reserved questions, with 95/100 products and 99/100 others. Each finalist solved four reserved questions missed by the other. The different GRPO schedule makes Early an alternative design. Use Units versus FlipUnits for the controlled experiment.
+
+![GRPO reward and validation accuracy for both finalists](figures/reward.png)
+
+## Files and checks
+
+- The root CSV and `early/submission.csv` retain the original CSV line endings. Git preserves these bytes through `.gitattributes`.
+- `metrics/` stores validation and reserve predictions, selected examples, recorded training statistics and [selected entry IDs](metrics/finals.json). Paths beginning with `/kaggle/working` in the logs record where training ran. The shell scripts use relative paths.
+- `python -B src/reward.py` runs the starter parser tests. With the course training CSV in place, `python -B src/score_reserve.py metrics/reserve_units.csv` scores the reserved predictions.
+- Run `python -B verify_artifacts.py` without the course data or GPU to verify both adapters, file hashes and the number of submitted rows.
+
+## Sources
+
+The assignment, data, baseline, answer parser and reward come from the NYU Deep Learning Fall 2026 Project 2 starter materials. The model is [Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct). We use [PEFT](https://github.com/huggingface/peft) for [LoRA](https://arxiv.org/abs/2106.09685) and [TRL](https://github.com/huggingface/trl) for [GRPO](https://arxiv.org/abs/2402.03300).

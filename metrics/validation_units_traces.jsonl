@@ -1,0 +1,300 @@
+{"id": "validation_0000", "completion": "69 - 41 = 28\nFINAL: 28", "pred": 28, "expression_sha256": "978b4f3b7d834d2fdf33aca5fd7a7570456351ee10f6d1e88a00ce538a62a66d"}
+{"id": "validation_0001", "completion": "17 * 9 = 153\nFINAL: 153", "pred": 153, "expression_sha256": "a26c9483f75342db76fe557dfeae8ca1965f849917fd8df6792ffcf3aff3465a"}
+{"id": "validation_0002", "completion": "79 - 78 = 1\nFINAL: 1", "pred": 1, "expression_sha256": "ac14e08a68921de183b058b7b46d6ebdf86d9f52893d3098b2f13a5e10d97da9"}
+{"id": "validation_0003", "completion": "66 * 8 = 528\n528 - 26 = 502\n66 * 7 = 462\n462 * 10 = 4620\n4620 + 502 = 5122\nFINAL: 5122", "pred": 5122, "expression_sha256": "1bd6a51ffc7555ed57bcea639613e682a167d3b0f10ec3ca9d54968ae246db53"}
+{"id": "validation_0004", "completion": "8 * 9 = 72\n50 + 72 = 122\nFINAL: 122", "pred": 122, "expression_sha256": "cb3c0dfa784d3ca26942538a17eae9c20532e17c207b98ca27a6b641c57144b2"}
+{"id": "validation_0005", "completion": "31 + 89 = 120\nFINAL: 120", "pred": 120, "expression_sha256": "326ba8e549d5858dfa4fbc6d32053b28e2f6f1d4546ce79a11ee0226e96c265c"}
+{"id": "validation_0006", "completion": "75 - 23 = 52\n52 * 7 = 364\nFINAL: 364", "pred": 364, "expression_sha256": "92840d684d5d07e2b9f9d35f236c1f68efd5c4057ad193a8d5ab26308be7fae1"}
+{"id": "validation_0007", "completion": "25 + 47 = 72\nFINAL: 72", "pred": 72, "expression_sha256": "11f92e8f3fcd1651847739948688d65e922420863412376ce849765334f34ae8"}
+{"id": "validation_0008", "completion": "22 + 45 = 67\nFINAL: 67", "pred": 67, "expression_sha256": "12880c6b25b8441d09cd6c952176ffbf718c3a1aae4a5ef412047d8fc04d3a79"}
+{"id": "validation_0009", "completion": "39 * 4 = 156\n156 - 29 = 127\n39 * 6 = 234\n234 * 10 = 2340\n2340 + 127 = 2467\nFINAL: 2467", "pred": 2467, "expression_sha256": "9fe19368a44e64d65061bdf670b257438fe95eeef8cc0ae82ef8ad027088cc2b"}
+{"id": "validation_0010", "completion": "42 * 7 = 294\nFINAL: 294", "pred": 294, "expression_sha256": "f1f85b145c5fb8632fb75f57cbdc28719a318807399153734473afb12a5d5bf2"}
+{"id": "validation_0011", "completion": "5 * 7 = 35\n86 + 35 = 121\nFINAL: 121", "pred": 121, "expression_sha256": "5ba46f9c9c2910d8362d460eea809ba28c2ec087a20bd544f229bdfff9b51b2a"}
+{"id": "validation_0012", "completion": "24 * 3 = 72\nFINAL: 72", "pred": 72, "expression_sha256": "90ccea513b70a0f20ff6c5194985df2fa745287fe581a65f63c5dd6ed891f1e3"}
+{"id": "validation_0013", "completion": "2 * 4 = 8\n49 + 8 = 57\nFINAL: 57", "pred": 57, "expression_sha256": "f43e910c65ab2e2e8b8ae6e8988ad75349d37b929e440ff3330d98dcf9ab934a"}
+{"id": "validation_0014", "completion": "99 - 42 = 57\n57 * 8 = 456\nFINAL: 456", "pred": 456, "expression_sha256": "0c4aa66d353148b0e433116b3f388f78683cfbd1bfd43d147ff597a8eacbcf17"}
+{"id": "validation_0015", "completion": "45 * 2 = 90\nFINAL: 90", "pred": 90, "expression_sha256": "cbd0779e4bf9e3fd387065a2c53d56089827bd7bcaa0a0d092d48b5b0de1f32c"}
+{"id": "validation_0016", "completion": "15 * 8 = 120\nFINAL: 120", "pred": 120, "expression_sha256": "04d6c2d9ebb9350c59f0f6c30dfa2cf4187526c9691ee04c8c638963f76f790a"}
+{"id": "validation_0017", "completion": "46 + 83 = 129\nFINAL: 129", "pred": 129, "expression_sha256": "7040352138d4e990f3f7bcf0b39680b8d71f99f07fa74d95fbc208faf3c01bd9"}
+{"id": "validation_0018", "completion": "75 - 57 = 18\n18 * 5 = 90\nFINAL: 90", "pred": 90, "expression_sha256": "62246e98096088c420689f1613499dd04957f1fc69ffb7f12d07237b59ac85e1"}
+{"id": "validation_0019", "completion": "3 * 6 = 18\n73 + 18 = 91\nFINAL: 91", "pred": 91, "expression_sha256": "02b711eb5271b62d03fd82e499a95d670b0f8ee24c7725575c1a79015650dd6c"}
+{"id": "validation_0020", "completion": "72 * 5 = 360\n360 - 44 = 316\n72 * 8 = 576\n576 * 10 = 5760\n5760 + 316 = 6076\nFINAL: 6076", "pred": 6076, "expression_sha256": "e50036c03df1b20c05c12297d4e8ecbd7af2676ca645e40b9607bef8f18679b1"}
+{"id": "validation_0021", "completion": "89 - 18 = 71\n71 * 6 = 426\nFINAL: 426", "pred": 426, "expression_sha256": "440d27a4afe39ac41c1f4e6498510847189876183f8bec3fdf437f49b071d704"}
+{"id": "validation_0022", "completion": "85 + 94 = 179\nFINAL: 179", "pred": 179, "expression_sha256": "6c34d08b1a7b4932f50542cdac28e0f20cd46cec30877f6f4f43ef209f646bf8"}
+{"id": "validation_0023", "completion": "84 - 13 = 71\nFINAL: 71", "pred": 71, "expression_sha256": "e419bcf5fd842949e923b50abdfbf8f32973022eb2d2b0c0ba2355b276a9435a"}
+{"id": "validation_0024", "completion": "65 - 19 = 46\n46 * 9 = 414\nFINAL: 414", "pred": 414, "expression_sha256": "06c36f8d28fc6f4f11b92823cdc8926fdbd713590d8c10d871aba5f3be309cf4"}
+{"id": "validation_0025", "completion": "5 * 6 = 30\n22 + 30 = 52\nFINAL: 52", "pred": 52, "expression_sha256": "ddaad511f1ac3400379f4bf3b8edcf496a874447863c56eff32bfdda3a05ad0a"}
+{"id": "validation_0026", "completion": "39 + 65 = 104\nFINAL: 104", "pred": 104, "expression_sha256": "617d4ff2b1d44669cad5d51c184931d3bf5fe3bb244c60f40901220d7fe6a2db"}
+{"id": "validation_0027", "completion": "65 - 33 = 32\n32 * 5 = 160\nFINAL: 160", "pred": 160, "expression_sha256": "dc3e0ca65d666a3caef29251e7cecfe0f38d895ae61dfc22280e83d32c3a8eba"}
+{"id": "validation_0028", "completion": "92 * 3 = 276\nFINAL: 276", "pred": 276, "expression_sha256": "cc8ddce78d51d9815b9b7998b71ed0aa3cf9736089a7acd7968acc5612377a2c"}
+{"id": "validation_0029", "completion": "3 * 5 = 15\n75 + 15 = 90\nFINAL: 90", "pred": 90, "expression_sha256": "31b12b6420fb3f85af01b2275fef6d4fc3ae77fc0233f531f3eb0b1ce152f3cb"}
+{"id": "validation_0030", "completion": "44 + 76 = 120\nFINAL: 120", "pred": 120, "expression_sha256": "6d8ccba560b83c244bcd6a0bfb4c6b4e8d1ee93f99098b0d592f59b8c64dfa21"}
+{"id": "validation_0031", "completion": "36 - 15 = 21\n21 * 8 = 168\nFINAL: 168", "pred": 168, "expression_sha256": "f07f136147a5e2ecae8b37afd67be42469baa11dcedd7289036e4602214f2899"}
+{"id": "validation_0032", "completion": "99 - 52 = 47\n47 * 7 = 329\nFINAL: 329", "pred": 329, "expression_sha256": "4cfb64d9f26f4be7e4b8782615eecf54b21ef6538104429321d6db8a8d549b28"}
+{"id": "validation_0033", "completion": "93 - 93 = 0\n0 * 9 = 0\nFINAL: 0", "pred": 0, "expression_sha256": "a0852a9ba713328883dcceb9afdabe43ae75fa964daef55dae55b2ed10f2d7c4"}
+{"id": "validation_0034", "completion": "4 * 8 = 32\n68 + 32 = 100\nFINAL: 100", "pred": 100, "expression_sha256": "0c355cb06a23540b60ebd81c4e87facde76174a2fc69d63e92aa85f9dc826df1"}
+{"id": "validation_0035", "completion": "32 * 2 = 64\nFINAL: 64", "pred": 64, "expression_sha256": "1a0db7eac838cd700ab035103d1c1afb657df7b5f0931765e3f9ad314d74706a"}
+{"id": "validation_0036", "completion": "46 - 38 = 8\nFINAL: 8", "pred": 8, "expression_sha256": "18bb4604d4e84570ad769561234ef0bbddc36cbedc2c7f5931e162c37112def6"}
+{"id": "validation_0037", "completion": "33 * 9 = 297\nFINAL: 297", "pred": 297, "expression_sha256": "0767a740aa9adebbbbe65c02786fb193fb912860ab048f04549c5f86115ccbfd"}
+{"id": "validation_0038", "completion": "79 + 87 = 166\nFINAL: 166", "pred": 166, "expression_sha256": "62331db32fe891dd6ede7633a44088a6f1809a8874af480fc49ed3a2f820f77c"}
+{"id": "validation_0039", "completion": "18 * 5 = 90\n90 - 86 = 4\n18 * 7 = 126\n126 * 10 = 1260\n1260 + 4 = 1264\nFINAL: 1264", "pred": 1264, "expression_sha256": "fd04b3c29c591bf141e97fc048c380e22058cca8f5b4b467a054a3ad23b9fc32"}
+{"id": "validation_0040", "completion": "13 * 7 = 91\n91 - 84 = 7\n13 * 6 = 78\n78 * 10 = 780\n780 + 7 = 787\nFINAL: 787", "pred": 787, "expression_sha256": "045dc5ca952e7607529725ac214931dd31e75a47d1630b5120c19b0c720f6021"}
+{"id": "validation_0041", "completion": "3 * 3 = 9\n96 + 9 = 105\nFINAL: 105", "pred": 105, "expression_sha256": "f8275a00337ce46821923d5cbc89a9aa7bfd57b1f374a444f5076ddef3a81494"}
+{"id": "validation_0042", "completion": "16 * 1 = 16\n16 - 38 = -22\n16 * 6 = 96\n96 * 10 = 960\n960 - 22 = 938\nFINAL: 938", "pred": 938, "expression_sha256": "dd0d2d9d6516683b9ad518d21300851a24459925c061fb43dc19d1d7941cf5b7"}
+{"id": "validation_0043", "completion": "65 + 97 = 162\nFINAL: 162", "pred": 162, "expression_sha256": "a32800c09e516312db390100c6cef589b90c1afbc29056b7f4a2218e0f37d6e9"}
+{"id": "validation_0044", "completion": "88 * 2 = 176\nFINAL: 176", "pred": 176, "expression_sha256": "b580fc6522fdbfa981856f1920ab5c380139eac9fb46226a2e7834d5dad95cd4"}
+{"id": "validation_0045", "completion": "11 * 9 = 99\n99 - 65 = 34\n11 * 4 = 44\n44 * 10 = 440\n440 + 34 = 474\nFINAL: 474", "pred": 474, "expression_sha256": "3b94b7f97a77b61264bbffb94011fe769ed5665c7d2f1b32ed4791bedcf96acb"}
+{"id": "validation_0046", "completion": "40 * 5 = 200\n200 - 50 = 150\n40 * 9 = 360\n360 * 10 = 3600\n3600 + 150 = 3750\nFINAL: 3750", "pred": 3750, "expression_sha256": "a16aed07bd553c6c62b9c39c66f400f5bb04d0c11e41dfd084a4f92876391a1a"}
+{"id": "validation_0047", "completion": "43 * 8 = 344\nFINAL: 344", "pred": 344, "expression_sha256": "5f5848f5a1bd5c2511ba615e6aa46b3ad52451465c95d7d90248ea874bf48d24"}
+{"id": "validation_0048", "completion": "13 * 8 = 104\nFINAL: 104", "pred": 104, "expression_sha256": "b588ce4c5ed57fe3d45c981e29249d01db2c853cad35a9514ad697d673c73fc8"}
+{"id": "validation_0049", "completion": "5 * 9 = 45\n98 + 45 = 143\nFINAL: 143", "pred": 143, "expression_sha256": "d17df304432e8d2d20b2642047d4031e3f7e496861dff9376da98dc0ea107155"}
+{"id": "validation_0050", "completion": "5 * 8 = 40\n70 + 40 = 110\nFINAL: 110", "pred": 110, "expression_sha256": "f6ff5cce084e0ff6b1b7ae3883814d1d51e5951ba44347bd03b9de9d359c06a9"}
+{"id": "validation_0051", "completion": "47 + 77 = 124\nFINAL: 124", "pred": 124, "expression_sha256": "35c65a2959effc7949cb0dc2f9174253981f41da9c79b748cb25428b71df348c"}
+{"id": "validation_0052", "completion": "57 + 69 = 126\nFINAL: 126", "pred": 126, "expression_sha256": "d151c4d9ba97aa69396fd0418becbe3efc8cb3c578ac21ca1af3061ddbb26ecc"}
+{"id": "validation_0053", "completion": "40 * 5 = 200\nFINAL: 200", "pred": 200, "expression_sha256": "673c7129fbbbe10530dbc756cf5f1628ab22dd7711e3eff339aa85fce594c0c2"}
+{"id": "validation_0054", "completion": "26 * 2 = 52\nFINAL: 52", "pred": 52, "expression_sha256": "bce4514b0f57bbfe2a5098b49b1d755bf379291960e7b262cef728700f4c7ceb"}
+{"id": "validation_0055", "completion": "82 - 62 = 20\n20 * 8 = 160\nFINAL: 160", "pred": 160, "expression_sha256": "88ec03f064d733f0cf2735755f76cdec2fe931403dfa267313baa7206186a9bf"}
+{"id": "validation_0056", "completion": "59 - 15 = 44\nFINAL: 44", "pred": 44, "expression_sha256": "1b628e1f463ac59a996f3efddde1fc51ee0a8a22981d7b22b8e5117bece85119"}
+{"id": "validation_0057", "completion": "28 * 7 = 196\nFINAL: 196", "pred": 196, "expression_sha256": "a2e87ea986de193b195e455590a3b45e6705107fd4b1f5fc0b05fd4f2a4c30a9"}
+{"id": "validation_0058", "completion": "39 * 6 = 234\nFINAL: 234", "pred": 234, "expression_sha256": "a96f063060ff9d7afd9dd9fd7336cdceef6b9de3076eeb7ba836fb929da3165d"}
+{"id": "validation_0059", "completion": "3 * 6 = 18\n40 + 18 = 58\nFINAL: 58", "pred": 58, "expression_sha256": "2b48e5039c8840e651af944d9e2889cf29fba4fc0d572bbfdae9d8e2b6b53ab9"}
+{"id": "validation_0060", "completion": "44 * 8 = 352\nFINAL: 352", "pred": 352, "expression_sha256": "05d20a9d79b9ba147dfeeedcbac311e0c33730e30feeaa8210b164c1e85fa60c"}
+{"id": "validation_0061", "completion": "72 - 58 = 14\n14 * 5 = 70\nFINAL: 70", "pred": 70, "expression_sha256": "025b322bebb296248b0b08758b6dbd53abd841a6dcf17c73f35b5f5c02f83d6d"}
+{"id": "validation_0062", "completion": "37 + 99 = 136\nFINAL: 136", "pred": 136, "expression_sha256": "802a3242465da41751696c26cb6f565f3d0fb352bca86691ee82c59d7040ddd3"}
+{"id": "validation_0063", "completion": "28 - 18 = 10\nFINAL: 10", "pred": 10, "expression_sha256": "d0292ba4c17bca0ba582fbad955a33bdcec5ea01ef87c99d5b4f161216978f82"}
+{"id": "validation_0064", "completion": "2 * 5 = 10\n58 + 10 = 68\nFINAL: 68", "pred": 68, "expression_sha256": "f82a1ff0ba246fe874feb7be34db55baf43ce19d0d47bb13d4ddf34300765651"}
+{"id": "validation_0065", "completion": "63 * 3 = 189\n189 - 16 = 173\n63 * 7 = 441\n441 * 10 = 4410\n4410 + 173 = 4583\nFINAL: 4583", "pred": 4583, "expression_sha256": "2c86b7fe9d6fb5e3941d1efec2a40f93d43fb53fb0fc89c47acbdfd042b5d93b"}
+{"id": "validation_0066", "completion": "56 * 8 = 448\n448 - 25 = 423\n56 * 7 = 392\n392 * 10 = 3920\n3920 + 423 = 4343\nFINAL: 4343", "pred": 4343, "expression_sha256": "97e209fc4834d44b180c627fb50d81c910d83d94be89420fddcd30848415b225"}
+{"id": "validation_0067", "completion": "84 - 11 = 73\n73 * 4 = 292\nFINAL: 292", "pred": 292, "expression_sha256": "9b67fe6e2db30e44a37a92ac4039ea3bd53ba7e5a4ce95d87468bd5cd9766d74"}
+{"id": "validation_0068", "completion": "27 * 6 = 162\n162 - 19 = 143\n27 * 5 = 135\n135 * 10 = 1350\n1350 + 143 = 1493\nFINAL: 1493", "pred": 1493, "expression_sha256": "172900ac8426d501ccdbeadbfba4affece6c1031f2f5111b592a8ea4ed97b1d2"}
+{"id": "validation_0069", "completion": "66 - 41 = 25\n25 * 5 = 125\nFINAL: 125", "pred": 125, "expression_sha256": "48443931b69819ea477274cff126e65d00f254f074111f6371459ef6f5ac2f74"}
+{"id": "validation_0070", "completion": "84 - 57 = 27\nFINAL: 27", "pred": 27, "expression_sha256": "397395874524bc85f310129f66c7fe8296af086f475383b636923fbc59db8f02"}
+{"id": "validation_0071", "completion": "11 * 6 = 66\n66 - 93 = -27\n11 * 4 = 44\n44 * 10 = 440\n440 - 27 = 413\nFINAL: 413", "pred": 413, "expression_sha256": "9104d397b97ed7dc9d00184689fee7272273c10b7014adc4ac3eface3354a43c"}
+{"id": "validation_0072", "completion": "31 * 9 = 279\nFINAL: 279", "pred": 279, "expression_sha256": "8961ae9cf71ca6fb28fefdc227c4140e19e47b6c33710ae57362aa6ee54ab2e1"}
+{"id": "validation_0073", "completion": "77 - 60 = 17\n17 * 9 = 153\nFINAL: 153", "pred": 153, "expression_sha256": "2c2b823ddcb8e0402a9997a8315c1d06e5b7f5b36ba59c595172493055ae4822"}
+{"id": "validation_0074", "completion": "60 - 38 = 22\nFINAL: 22", "pred": 22, "expression_sha256": "91381f92a05187eecd9354296ba0ad3cb691f472a17705194cbd52f620f0342f"}
+{"id": "validation_0075", "completion": "21 * 7 = 147\nFINAL: 147", "pred": 147, "expression_sha256": "baccd8d7bb6295baca55b42f275ce7de1ccad218fd1217d3cb4f23909bd0da75"}
+{"id": "validation_0076", "completion": "46 - 31 = 15\nFINAL: 15", "pred": 15, "expression_sha256": "4631cafc4415df682d5329e6cc6f7e0f8bff55496871dc861c570fe4414053b8"}
+{"id": "validation_0077", "completion": "62 - 50 = 12\nFINAL: 12", "pred": 12, "expression_sha256": "8f4e576a28ca770550c7d5ff25e599a482163b5e07d59f0ba8059d3c06c08043"}
+{"id": "validation_0078", "completion": "75 - 54 = 21\n21 * 2 = 42\nFINAL: 42", "pred": 42, "expression_sha256": "c5602abd6a458176996035c987849da0f4720aebdbde2e5fd3722215dd02d7cf"}
+{"id": "validation_0079", "completion": "12 + 74 = 86\nFINAL: 86", "pred": 86, "expression_sha256": "75293a7b32abbe1da8ec623d63dd107fb872ae404b1eaa507f23ff09ca46f541"}
+{"id": "validation_0080", "completion": "4 * 5 = 20\n16 + 20 = 36\nFINAL: 36", "pred": 36, "expression_sha256": "390eab665a75d0dcb3a2537d2987bdce4f0a7fd1cf920eee464e72ad0ecbaf4f"}
+{"id": "validation_0081", "completion": "70 - 68 = 2\nFINAL: 2", "pred": 2, "expression_sha256": "21aa6348046ffae811761781e6d2403b230084aee9a9c546f4339977a62653f5"}
+{"id": "validation_0082", "completion": "45 - 30 = 15\nFINAL: 15", "pred": 15, "expression_sha256": "8e76ca10651a102512ef01e71ada855bc822118d66fe5e5625d9e6851c00d75c"}
+{"id": "validation_0083", "completion": "36 * 1 = 36\n36 - 62 = -26\n36 * 8 = 288\n288 * 10 = 2880\n2880 - 26 = 2854\nFINAL: 2854", "pred": 2854, "expression_sha256": "536486049152c7fe7b807ad3cfd2bcfbe4654432fdc318143bf15e66d757a391"}
+{"id": "validation_0084", "completion": "45 + 88 = 133\nFINAL: 133", "pred": 133, "expression_sha256": "cdd44c7892d11e4f150a6344868b4f8eb15bd43d603b567f3145b916fb8de72c"}
+{"id": "validation_0085", "completion": "17 + 67 = 84\nFINAL: 84", "pred": 84, "expression_sha256": "81ff1332054a8dad64ad2703339d8757c445ff97d59ae12eafd3996648940b2f"}
+{"id": "validation_0086", "completion": "40 + 92 = 132\nFINAL: 132", "pred": 132, "expression_sha256": "766c55660a6202ef174d4c19a249b3717f7c707a88994faadec4d1d27d2617b9"}
+{"id": "validation_0087", "completion": "28 + 59 = 87\nFINAL: 87", "pred": 87, "expression_sha256": "ae8b12e4a54198f5ae7d413218e6e03f1fd71b6e366f8c7d1d3d32920ba68cfa"}
+{"id": "validation_0088", "completion": "2 * 9 = 18\n65 + 18 = 83\nFINAL: 83", "pred": 83, "expression_sha256": "a3c7ecbd458bef1382b71db90cbd1c2d5b76aae4051280c8fd3bfb22882f381a"}
+{"id": "validation_0089", "completion": "97 - 40 = 57\nFINAL: 57", "pred": 57, "expression_sha256": "ebd46074e774b432fd88b804baff67f1bf7842085f9ed3a098b9e999b59fd07c"}
+{"id": "validation_0090", "completion": "90 - 36 = 54\n54 * 8 = 432\nFINAL: 432", "pred": 432, "expression_sha256": "47d8b537f655e43c3b461cbea0ee7411ddfe53fe83253955cac0d7a15d0302a6"}
+{"id": "validation_0091", "completion": "43 - 39 = 4\nFINAL: 4", "pred": 4, "expression_sha256": "0e4180b006dd5c97d79915005d62e47507268a3fb5488093215d59407bb76bb2"}
+{"id": "validation_0092", "completion": "3 * 9 = 27\n90 + 27 = 117\nFINAL: 117", "pred": 117, "expression_sha256": "9fe260faabf7169274214b21e4f2e188e895efa6fa9dfdf9c6512cb369aadc5f"}
+{"id": "validation_0093", "completion": "15 + 37 = 52\nFINAL: 52", "pred": 52, "expression_sha256": "36767f5e062e2771813ea914ac11fa3a9a77d1246d095cfa1f50f85381fe14d3"}
+{"id": "validation_0094", "completion": "31 + 54 = 85\nFINAL: 85", "pred": 85, "expression_sha256": "1c368ce0b69d25c6ed051bc0b876a049f56e757538e4e7255e05e807875b73c3"}
+{"id": "validation_0095", "completion": "57 * 9 = 513\n513 - 22 = 491\n57 * 7 = 409\n409 * 10 = 4090\n4090 + 491 = 4581\nFINAL: 4581", "pred": 4581, "expression_sha256": "30374df25dc509ef6ce337953142207fe7ec8d5ca2d0bb889d58106277abb864"}
+{"id": "validation_0096", "completion": "57 + 95 = 152\nFINAL: 152", "pred": 152, "expression_sha256": "3791e5d502893fd45f456b3b563e107d8352223a5cd33632715a06654a1ff6c7"}
+{"id": "validation_0097", "completion": "30 * 7 = 210\n210 - 71 = 139\n30 * 3 = 90\n90 * 10 = 900\n900 + 139 = 1039\nFINAL: 1039", "pred": 1039, "expression_sha256": "37677477a642633489dda4dcf5f840739ef624532a546d936de246de83869a02"}
+{"id": "validation_0098", "completion": "31 + 48 = 79\nFINAL: 79", "pred": 79, "expression_sha256": "a50ac5add88d93e10aa96b15c58ee5b198b73be6dc1dedce67cb8105352e6685"}
+{"id": "validation_0099", "completion": "87 + 94 = 181\nFINAL: 181", "pred": 181, "expression_sha256": "569f50dc0819e1c5bb2e2753ae389e6bed1db1a18d9e60b0e0bf9418a1800828"}
+{"id": "validation_0100", "completion": "45 * 4 = 180\nFINAL: 180", "pred": 180, "expression_sha256": "3491851a5d7a76ebd6c42d2a211cceddbf8ae1fe3577c6f4f9da32413a60c5bf"}
+{"id": "validation_0101", "completion": "39 + 80 = 119\nFINAL: 119", "pred": 119, "expression_sha256": "d94b24f0514e8f1ce2b47df68f5039806ad0841923d214bbfd8118e2695d3c4e"}
+{"id": "validation_0102", "completion": "6 * 8 = 48\n52 + 48 = 100\nFINAL: 100", "pred": 100, "expression_sha256": "96d130175183cd5fdbc5d72db7adbdcdc92daa314e9ae72b0de285e9ec440452"}
+{"id": "validation_0103", "completion": "3 * 7 = 21\n72 + 21 = 93\nFINAL: 93", "pred": 93, "expression_sha256": "9ca8c692d14bba21c7762df5084711fbbfffe4233230d4f09e6eb7c10f540445"}
+{"id": "validation_0104", "completion": "86 - 29 = 57\n57 * 8 = 456\nFINAL: 456", "pred": 456, "expression_sha256": "fa1ccd065f3021bcbb212fdd79612290f9c207c7d68dde30e05605fb9db732e9"}
+{"id": "validation_0105", "completion": "79 * 9 = 711\nFINAL: 711", "pred": 711, "expression_sha256": "76ea1dced13211b77871eb1f160ad3802c29a60a6529e7fe92508a1e13b4486d"}
+{"id": "validation_0106", "completion": "21 * 2 = 42\n42 - 88 = -46\n21 * 6 = 126\n126 * 10 = 1260\n1260 - 46 = 1214\nFINAL: 1214", "pred": 1214, "expression_sha256": "2b63e10c540db5b64accaf394eaad765a16b295add3baad0503f4d8bdfb03810"}
+{"id": "validation_0107", "completion": "53 - 34 = 19\n19 * 8 = 152\nFINAL: 152", "pred": 152, "expression_sha256": "84dca4f05b1dda1a8b937c51544e885e73c964ed54e438e07f5b13fcaebb22d3"}
+{"id": "validation_0108", "completion": "78 * 7 = 546\n546 - 68 = 478\n78 * 9 = 702\n702 * 10 = 7020\n7020 + 478 = 7498\nFINAL: 7498", "pred": 7498, "expression_sha256": "cbcb4b6a164ae20bfdd823ff7352540310aad83e1fb726e83da2c9a0ef62a497"}
+{"id": "validation_0109", "completion": "65 - 38 = 27\n27 * 5 = 135\nFINAL: 135", "pred": 135, "expression_sha256": "d9de5c8ae34ccdfbd3af59c5782d6aec77104993bb5dace437224b39ce32cc4e"}
+{"id": "validation_0110", "completion": "83 - 81 = 2\nFINAL: 2", "pred": 2, "expression_sha256": "41f14a28e6cbe293c7c91a2a5b05350a9b0492a6e1eb277043be54cfa328b45f"}
+{"id": "validation_0111", "completion": "11 * 4 = 44\n44 - 27 = 17\n11 * 3 = 33\n33 * 10 = 330\n330 + 17 = 347\nFINAL: 347", "pred": 347, "expression_sha256": "76daad702855d4d2a409c82dc84306e02a36099da30ac6dd8aebf4e56aee6ef6"}
+{"id": "validation_0112", "completion": "65 - 20 = 45\n45 * 2 = 90\nFINAL: 90", "pred": 90, "expression_sha256": "e3ffaf61c847533195a5ffd77065c5fe06754880ffee42c3ed05ff4e5f2b1ec7"}
+{"id": "validation_0113", "completion": "44 - 10 = 34\n34 * 6 = 204\nFINAL: 204", "pred": 204, "expression_sha256": "c21772adca3320a28e31f38e167d196c59415149f1b354238be6b38146541a5a"}
+{"id": "validation_0114", "completion": "65 - 45 = 20\n20 * 8 = 160\nFINAL: 160", "pred": 160, "expression_sha256": "b17a4a799d822d5b9e1c54902f76338c0111c44350bb4d00b6228d63861f1a4c"}
+{"id": "validation_0115", "completion": "49 + 75 = 124\nFINAL: 124", "pred": 124, "expression_sha256": "99352a2d2fdeac2ff8996f865b64195209936ec9588da8c326418dbe7ca280f8"}
+{"id": "validation_0116", "completion": "2 * 5 = 10\n68 + 10 = 78\nFINAL: 78", "pred": 78, "expression_sha256": "3758576e71a18f3d4ad2817959f15cd7787c46fd676dff6c2de51e29170fa92b"}
+{"id": "validation_0117", "completion": "3 * 7 = 21\n94 + 21 = 115\nFINAL: 115", "pred": 115, "expression_sha256": "f6e5f1abd47cbace481f5a75209e0b989d9eccba710ee8b18e14eaf969823ae0"}
+{"id": "validation_0118", "completion": "5 * 8 = 40\n51 + 40 = 91\nFINAL: 91", "pred": 91, "expression_sha256": "fa41234af38c544d024bf072b54d02cfc9c4e83501b70ee165d86e490a0b00c3"}
+{"id": "validation_0119", "completion": "67 - 45 = 22\n22 * 8 = 176\nFINAL: 176", "pred": 176, "expression_sha256": "d6b2826bcc58389b21110fd0dd7f18cf9647d999dbe4b702c06ff8476639625a"}
+{"id": "validation_0120", "completion": "13 * 5 = 65\n65 - 31 = 34\n13 * 3 = 39\n39 * 10 = 390\n390 + 34 = 424\nFINAL: 424", "pred": 424, "expression_sha256": "6768f7e3879decc9b41530bcdbee346e1a4016e3958803bb7a192df85224495a"}
+{"id": "validation_0121", "completion": "33 + 42 = 75\nFINAL: 75", "pred": 75, "expression_sha256": "eea52365bd5d05ceed2318b8b6554e2c0d6f811e3ae520918c22f2ebb171784d"}
+{"id": "validation_0122", "completion": "38 * 8 = 304\nFINAL: 304", "pred": 304, "expression_sha256": "3a564614a8103753fda3593bb2aa765717a069dcfd96541e923fefc305860add"}
+{"id": "validation_0123", "completion": "35 * 9 = 315\nFINAL: 315", "pred": 315, "expression_sha256": "e97b7e1fcf0b8d0a326bd4af0d3bbebfaa77a507a1de6145fa85c9b8cee5f54c"}
+{"id": "validation_0124", "completion": "48 - 14 = 34\n34 * 7 = 238\nFINAL: 238", "pred": 238, "expression_sha256": "77a1549f879a10afcbe368f6841e9a2ea24f9893c8b45d3ed7d04e194c6d1da7"}
+{"id": "validation_0125", "completion": "71 - 47 = 24\nFINAL: 24", "pred": 24, "expression_sha256": "649c1c9c3f0e92cfe012417eed33e1b879a660ea1593fec545e068d715df187a"}
+{"id": "validation_0126", "completion": "35 * 2 = 70\n70 - 56 = 14\n35 * 9 = 315\n315 * 10 = 3150\n3150 + 14 = 3164\nFINAL: 3164", "pred": 3164, "expression_sha256": "9f8d3e54615f02861b7b64517ad2b50529082f4bc3ee996d8e6868b1366b5856"}
+{"id": "validation_0127", "completion": "61 * 8 = 488\n488 - 36 = 452\n61 * 6 = 366\n366 * 10 = 3660\n3660 + 452 = 4112\nFINAL: 4112", "pred": 4112, "expression_sha256": "ef550f6c33718d4819a8e548156dbbc286af65d5649014a299122d56284162ab"}
+{"id": "validation_0128", "completion": "11 - 11 = 0\nFINAL: 0", "pred": 0, "expression_sha256": "b1182728890b7211e9e910369aa5922479d6b889c06e68b80c938a3942605cdc"}
+{"id": "validation_0129", "completion": "34 + 86 = 120\nFINAL: 120", "pred": 120, "expression_sha256": "7e7b322768b70cf0dd6d244799a63cecedc0cf877925c3549c78aaca3e7b73ff"}
+{"id": "validation_0130", "completion": "83 * 8 = 664\n664 - 18 = 646\n83 * 9 = 747\n747 * 10 = 7470\n7470 + 646 = 8116\nFINAL: 8116", "pred": 8116, "expression_sha256": "96723ed49781db2653d7dbc257d50b7091c091a6ab56091b795153d220e27caf"}
+{"id": "validation_0131", "completion": "35 * 4 = 140\n140 - 34 = 106\n35 * 4 = 140\n140 * 10 = 1400\n1400 + 106 = 1506\nFINAL: 1506", "pred": 1506, "expression_sha256": "38fba625b10f8dba913e46148abaa1c83d7f3416f23dfe6792eeb9e90b990ca7"}
+{"id": "validation_0132", "completion": "85 + 86 = 171\nFINAL: 171", "pred": 171, "expression_sha256": "5abb3d8e5a5f0f091bb733bbf826b12759324387473450b05b8d0c2b9a1c133f"}
+{"id": "validation_0133", "completion": "66 * 3 = 198\nFINAL: 198", "pred": 198, "expression_sha256": "e6688a57c266f968a571a21b193b5a08bee3cb13bb62734e9fdd92e1570e2830"}
+{"id": "validation_0134", "completion": "69 + 74 = 143\nFINAL: 143", "pred": 143, "expression_sha256": "b5db1ae028a41228539708c8a4f2d5012f9d027a748dafbb895cb567fe16613f"}
+{"id": "validation_0135", "completion": "73 * 9 = 657\nFINAL: 657", "pred": 657, "expression_sha256": "17bc59902a0ee6c3187bf5abe54b86fcae98de7f24e50c7bd9a5c61fedfe366d"}
+{"id": "validation_0136", "completion": "38 * 7 = 266\nFINAL: 266", "pred": 266, "expression_sha256": "71798dd3c4f8dcc7d8a21ea31e44da9b40bcb07913c5f2c3db99274e64b81ef9"}
+{"id": "validation_0137", "completion": "36 * 2 = 72\n72 - 50 = 22\n36 * 8 = 288\n288 * 10 = 2880\n2880 + 22 = 2902\nFINAL: 2902", "pred": 2902, "expression_sha256": "ee2b2ecce18d2fd261310feae893c535565bf2ee9bbc0d31268639dcf2062cba"}
+{"id": "validation_0138", "completion": "81 * 5 = 405\nFINAL: 405", "pred": 405, "expression_sha256": "590f2d2d559e7f5babe75c1e08f6cfd8f4dde09ff2036d10910cf9c563329e50"}
+{"id": "validation_0139", "completion": "4 * 9 = 36\n40 + 36 = 76\nFINAL: 76", "pred": 76, "expression_sha256": "67b620357009146ba11bedba85832713795fc24311c22616d3771d9d31368c5a"}
+{"id": "validation_0140", "completion": "76 - 37 = 39\nFINAL: 39", "pred": 39, "expression_sha256": "60f5ea2abae48524e61650811155933a1a0593664b54f9a72c91b3aa22b83828"}
+{"id": "validation_0141", "completion": "67 * 8 = 536\n536 - 39 = 497\n67 * 7 = 469\n469 * 10 = 4690\n4690 + 497 = 5187\nFINAL: 5187", "pred": 5187, "expression_sha256": "e13513e60392a84b00225d29f21514b47442286524aaf51ada2eba3f1b0fd773"}
+{"id": "validation_0142", "completion": "59 * 6 = 354\nFINAL: 354", "pred": 354, "expression_sha256": "6baa54a283d0970a9f2c13d783389091f9153d20b2bb51aceb0259ac97cdb188"}
+{"id": "validation_0143", "completion": "33 * 5 = 165\n165 - 88 = 77\n33 * 7 = 231\n231 * 10 = 2310\n2310 + 77 = 2387\nFINAL: 2387", "pred": 2387, "expression_sha256": "f2bc470c4ac017df4b2ecd7230890a4e8f42deba81ec9fd5c21a37790f6e4b6a"}
+{"id": "validation_0144", "completion": "99 - 62 = 37\n37 * 3 = 111\nFINAL: 111", "pred": 111, "expression_sha256": "f60454ec77d73dea671f293c74dc8bfa441c7f1b2512fba38b6f00c7cd7d26a7"}
+{"id": "validation_0145", "completion": "2 * 2 = 4\n50 + 4 = 54\nFINAL: 54", "pred": 54, "expression_sha256": "052cb7eaaacd87fc14462434b87fae40896013d89af5edd5a3c6ed9bd6a75f9c"}
+{"id": "validation_0146", "completion": "90 * 8 = 720\nFINAL: 720", "pred": 720, "expression_sha256": "a7d4dbb2ed9b97fb5edc8d24d3ae1c28adfde28e3c62078e58511ea41a02fa25"}
+{"id": "validation_0147", "completion": "5 * 6 = 30\n77 + 30 = 107\nFINAL: 107", "pred": 107, "expression_sha256": "664c40f37df68ffb4702df29ca268eba1b899c40714e59bf82442cb3cd4c87e0"}
+{"id": "validation_0148", "completion": "31 + 91 = 122\nFINAL: 122", "pred": 122, "expression_sha256": "cdff0e86a11bf36a4a0403aef67703dfb1aa3475e906947dbc44d94a170b43a3"}
+{"id": "validation_0149", "completion": "6 * 9 = 54\n80 + 54 = 134\nFINAL: 134", "pred": 134, "expression_sha256": "f3ad7a5e3082c6a1e4eb2c275f5cb6bf608222268ab24412b6b13b80f65d47cf"}
+{"id": "validation_0150", "completion": "88 - 42 = 46\n46 * 8 = 368\nFINAL: 368", "pred": 368, "expression_sha256": "683661ae42aea9a6c7014d4f4e69a3b8274bbf21c7b8a724579b6d8f170097c0"}
+{"id": "validation_0151", "completion": "9 * 9 = 81\n71 + 81 = 152\nFINAL: 152", "pred": 152, "expression_sha256": "89438a4188ed657238ac7bc79700782ce35a90b73042d7ed0e99d0428710e7e7"}
+{"id": "validation_0152", "completion": "49 + 95 = 144\nFINAL: 144", "pred": 144, "expression_sha256": "4a5c77753047fb1eb7bc149d9b448856e383ac2056c3e0af1cc2fe6fc3bc6f68"}
+{"id": "validation_0153", "completion": "5 * 6 = 30\n27 + 30 = 57\nFINAL: 57", "pred": 57, "expression_sha256": "0139919fa74416c9f507e9f0b550bb7eb25804307244402d17fb43f4e422310a"}
+{"id": "validation_0154", "completion": "49 * 0 = 0\n0 - 73 = -73\n49 * 5 = 245\n245 * 10 = 2450\n2450 - 73 = 2377\nFINAL: 2377", "pred": 2377, "expression_sha256": "570150ecd164d74242c6e0abff3f216c114d2c9123f126f6493edcdbf4c519c3"}
+{"id": "validation_0155", "completion": "35 * 6 = 210\n210 - 69 = 141\n35 * 6 = 210\n210 * 10 = 2100\n2100 + 141 = 2241\nFINAL: 2241", "pred": 2241, "expression_sha256": "287b129d11abe835936f27370845df94ca73bdaec3bc1799c43035333bc1684a"}
+{"id": "validation_0156", "completion": "31 * 7 = 217\n217 - 32 = 185\n31 * 6 = 186\n186 * 10 = 1860\n1860 + 185 = 2045\nFINAL: 2045", "pred": 2045, "expression_sha256": "f74e6bff4086206cc7f702cbbe04ded51c3e3bc985a53d4bb31d1857fd56fe6e"}
+{"id": "validation_0157", "completion": "47 * 6 = 282\n282 - 57 = 225\n47 * 7 = 329\n329 * 10 = 3290\n3290 + 225 = 3515\nFINAL: 3515", "pred": 3515, "expression_sha256": "afdea2d984586bb0e4d2ff0f024992adb39d3cad4d2cd26f0ff696f80c9b226c"}
+{"id": "validation_0158", "completion": "9 * 9 = 81\n81 + 81 = 162\nFINAL: 162", "pred": 162, "expression_sha256": "61afa49e01c0c4a0ac3ee8f0b99c0686cd8fc72ff907667d4000a2caf9c14e8a"}
+{"id": "validation_0159", "completion": "6 * 8 = 48\n81 + 48 = 129\nFINAL: 129", "pred": 129, "expression_sha256": "68b5cd28f95d1caf8a7dc847668a34bc3caf66dd2066af21864ecffe43ff1754"}
+{"id": "validation_0160", "completion": "19 * 1 = 19\n19 - 69 = -50\n19 * 3 = 57\n57 * 10 = 570\n570 - 50 = 520\nFINAL: 520", "pred": 520, "expression_sha256": "cbd6be20e52ea6519737d7a6c9fbee09cb0fb566cd9cd00c8b9670e1109b3a6f"}
+{"id": "validation_0161", "completion": "59 * 0 = 0\n0 - 82 = -82\n59 * 8 = 472\n472 * 10 = 4720\n4720 - 82 = 4638\nFINAL: 4638", "pred": 4638, "expression_sha256": "51a5611e39ab0955e2f7575be9c776a70bd1b77bc09a26085c44d689cc9c4407"}
+{"id": "validation_0162", "completion": "88 - 58 = 30\n30 * 8 = 240\nFINAL: 240", "pred": 240, "expression_sha256": "dcc449dfe483207f224402f1b701004221478ae648243a8c2eeea5b99e125442"}
+{"id": "validation_0163", "completion": "25 * 6 = 150\nFINAL: 150", "pred": 150, "expression_sha256": "baa0665ee1df58d86dd21cd172646302f20eb664e673c5b2dd5f8336322722ee"}
+{"id": "validation_0164", "completion": "54 - 10 = 44\nFINAL: 44", "pred": 44, "expression_sha256": "80244760b47026a344ee1b208692ccf63d382f72827f77c2451526384b2d5745"}
+{"id": "validation_0165", "completion": "2 * 4 = 8\n61 + 8 = 69\nFINAL: 69", "pred": 69, "expression_sha256": "ced2c014b7f99909033627ac4ae9435e1153b8a8f1390fdba3d94e44baae61b7"}
+{"id": "validation_0166", "completion": "30 + 98 = 128\nFINAL: 128", "pred": 128, "expression_sha256": "2fb1ffcde8241931076095f353b26685b33fb70e68bf1d98db685a9278b277c5"}
+{"id": "validation_0167", "completion": "45 * 3 = 135\nFINAL: 135", "pred": 135, "expression_sha256": "ad4e6a04d56a6cdafe533d15b03f82ce0a2bb0815421e63ce3e48f040fd3ae16"}
+{"id": "validation_0168", "completion": "87 - 32 = 55\nFINAL: 55", "pred": 55, "expression_sha256": "4aa259cc287e9a6719c402de5e924eff8528bcb13ffc175dd92ae0dd97d42667"}
+{"id": "validation_0169", "completion": "81 - 34 = 47\nFINAL: 47", "pred": 47, "expression_sha256": "67e09a1382176c46fde680d062e096344e5e7d3dc87d91eb3df93133fc83b6c6"}
+{"id": "validation_0170", "completion": "62 - 13 = 49\n49 * 7 = 343\nFINAL: 343", "pred": 343, "expression_sha256": "e0c9a7cdd1e52c626c05ad2b3234fec5ee826b65711a33da6f5de395921afb2e"}
+{"id": "validation_0171", "completion": "58 + 67 = 125\nFINAL: 125", "pred": 125, "expression_sha256": "79d3b52bb74cca67bd4c95488d80785d82fa1f2ac09d3c484baa36a2529c5c4c"}
+{"id": "validation_0172", "completion": "34 * 7 = 238\nFINAL: 238", "pred": 238, "expression_sha256": "0688a9d93ebddab25c79f2ea88ae44b0bccf7eef8b78b9fa04bdf844f9302b2d"}
+{"id": "validation_0173", "completion": "15 + 56 = 71\nFINAL: 71", "pred": 71, "expression_sha256": "c2938251ec1da5d99ee44f26ded8e4c6acbd3cebae2f251e24bf0233592c0661"}
+{"id": "validation_0174", "completion": "4 * 9 = 36\n11 + 36 = 47\nFINAL: 47", "pred": 47, "expression_sha256": "b7538dbd0f082f6a28b8ced2e6c4944e0bde9a6e1e6445e49dcf488d19aeeee2"}
+{"id": "validation_0175", "completion": "91 * 7 = 637\nFINAL: 637", "pred": 637, "expression_sha256": "ff75b6fffe419a2cb1e4930d36de65de8183f27e101e924162e9bd819a01b815"}
+{"id": "validation_0176", "completion": "2 * 7 = 14\n52 + 14 = 66\nFINAL: 66", "pred": 66, "expression_sha256": "7ea6bd33c2363bdbfdde0bb54d91a9e34a30a272b1caa924bd37e30cd9502db1"}
+{"id": "validation_0177", "completion": "6 * 8 = 48\n49 + 48 = 97\nFINAL: 97", "pred": 97, "expression_sha256": "affc9159387892c362c69b8d5251875923a0304f2a38e3a63be932da8048814e"}
+{"id": "validation_0178", "completion": "5 * 8 = 40\n17 + 40 = 57\nFINAL: 57", "pred": 57, "expression_sha256": "5d95eb1d2c37395faa7324fe72f014d34ea50e71ad66e865ab8ccccc7f5443d1"}
+{"id": "validation_0179", "completion": "25 - 19 = 6\n6 * 6 = 36\nFINAL: 36", "pred": 36, "expression_sha256": "2a3dacb5e312294cf6458ae356c51e9a6c21df03de27fa3ae6bab07e2536e701"}
+{"id": "validation_0180", "completion": "73 - 28 = 45\nFINAL: 45", "pred": 45, "expression_sha256": "9726067a82a4338d1fe1be15e500410ecf76a7d7915c244686c2cb0854f41bb6"}
+{"id": "validation_0181", "completion": "65 - 41 = 24\nFINAL: 24", "pred": 24, "expression_sha256": "42fe2dfed5ef276c9a1dd372253cc393162b3db065d50919a4a6a39d4421aa01"}
+{"id": "validation_0182", "completion": "61 - 18 = 43\nFINAL: 43", "pred": 43, "expression_sha256": "30ad2d213770b5ceda58b2ca6552d027d8ca4ff2fada0742807fd5a1dff1fb95"}
+{"id": "validation_0183", "completion": "4 * 8 = 32\n57 + 32 = 89\nFINAL: 89", "pred": 89, "expression_sha256": "28b606fd349e40651d9eea5a44b976c506937b8f909f866d97f3e643eb39eea8"}
+{"id": "validation_0184", "completion": "43 + 78 = 121\nFINAL: 121", "pred": 121, "expression_sha256": "de87023a2105b4ff9448a89cc4e1b419776a2b1e7b6dbc8accf79745ec34c5fe"}
+{"id": "validation_0185", "completion": "48 - 16 = 32\nFINAL: 32", "pred": 32, "expression_sha256": "650981bcad08bc4343c0fc273db158422aee3b40a8bc16f6f56f91cbca7c3472"}
+{"id": "validation_0186", "completion": "79 - 42 = 37\n37 * 6 = 222\nFINAL: 222", "pred": 222, "expression_sha256": "367433b113d8b71ac0bc32b622270eb55c6df7ca2dec1a093554bf0b4b6fb3e4"}
+{"id": "validation_0187", "completion": "7 * 8 = 56\n32 + 56 = 88\nFINAL: 88", "pred": 88, "expression_sha256": "edff3169aa034f574567c9801654a8dcd43fca9b711f021699f5adad53ecdba3"}
+{"id": "validation_0188", "completion": "78 * 8 = 624\n624 - 27 = 597\n78 * 8 = 624\n624 * 10 = 6240\n6240 + 597 = 6837\nFINAL: 6837", "pred": 6837, "expression_sha256": "94c446ceaec55eb8268d3e2bb18caeda2136d4d523710007b4d2f945bc80e077"}
+{"id": "validation_0189", "completion": "76 - 73 = 3\nFINAL: 3", "pred": 3, "expression_sha256": "240a2d128129fb318cfa6dba95acba024c1286429297745aec2ba86c47d63697"}
+{"id": "validation_0190", "completion": "17 * 5 = 85\nFINAL: 85", "pred": 85, "expression_sha256": "09be3a021b62972f8c7d311734cb8ba794d74cb5b78a498f4e95be3989e95d6e"}
+{"id": "validation_0191", "completion": "56 * 9 = 504\nFINAL: 504", "pred": 504, "expression_sha256": "dad1aebb223f4d1f4be9208de4c4e90f33be4547b7c95fc8205eb80e7962c1cf"}
+{"id": "validation_0192", "completion": "10 + 33 = 43\nFINAL: 43", "pred": 43, "expression_sha256": "5aec274edccec32f200c9f49bdb1b6d51dc968679ac70a52414ffb08cb9c2863"}
+{"id": "validation_0193", "completion": "62 - 36 = 26\n26 * 2 = 52\nFINAL: 52", "pred": 52, "expression_sha256": "cb1c47654c13686a9dfcee8dc1bcbf1b1f4fdcc8582e847c7a6aff31401edf71"}
+{"id": "validation_0194", "completion": "2 * 8 = 16\n36 + 16 = 52\nFINAL: 52", "pred": 52, "expression_sha256": "41cde7cc77348cf6f2fbec443044d88a6f7a59507c50a911cbd7d4dc8ed31414"}
+{"id": "validation_0195", "completion": "79 * 7 = 553\n553 - 43 = 510\n79 * 9 = 711\n711 * 10 = 7110\n7110 + 510 = 7620\nFINAL: 7620", "pred": 7620, "expression_sha256": "75a4e9f4bfbf1ce5ce8de4fa1dae718040d8e0ab4f626054a6d79f2a644f4b73"}
+{"id": "validation_0196", "completion": "86 - 86 = 0\n0 * 6 = 0\nFINAL: 0", "pred": 0, "expression_sha256": "e3e4ea0cda8a7afd676679b3b8930dbcc1173447a3962fe14b4853780e626e68"}
+{"id": "validation_0197", "completion": "6 * 9 = 54\n31 + 54 = 85\nFINAL: 85", "pred": 85, "expression_sha256": "64509f0bfdac0a80f4c9f875a4445d80043896b2c49d0c690515706ab8ca4d76"}
+{"id": "validation_0198", "completion": "66 - 30 = 36\n36 * 7 = 252\nFINAL: 252", "pred": 252, "expression_sha256": "0e64f3a5e6f33efafeed925d6a11ec1a535463b0ddcbd3a00b9b5a01d273b57d"}
+{"id": "validation_0199", "completion": "37 * 3 = 111\nFINAL: 111", "pred": 111, "expression_sha256": "fe02d45716666b40a06c620ef0da1e9e6e0adbc18dd1b3f7391108c086bd4d79"}
+{"id": "validation_0200", "completion": "75 - 67 = 8\nFINAL: 8", "pred": 8, "expression_sha256": "da2c66ea04cd7e83c95cef35099127361928aec3d797b5ef2e8ea16f057cb8bc"}
+{"id": "validation_0201", "completion": "51 - 50 = 1\n1 * 7 = 7\nFINAL: 7", "pred": 7, "expression_sha256": "59eb60fea029d8f268034118bf5c3c268c74ca281e9c399d1c33aa9b9c6774a8"}
+{"id": "validation_0202", "completion": "14 * 4 = 56\nFINAL: 56", "pred": 56, "expression_sha256": "2226c92ea86e85ebb04e17b6ccf5510908b58d5c98274a49dad00d6930d6ba70"}
+{"id": "validation_0203", "completion": "79 - 32 = 47\nFINAL: 47", "pred": 47, "expression_sha256": "24aa247c491be5d81c10b1ef459dab1421a99dd2aee5e489ee12eb87b645699c"}
+{"id": "validation_0204", "completion": "52 - 25 = 27\n27 * 7 = 189\nFINAL: 189", "pred": 189, "expression_sha256": "2de9f1822efce51296f767dd2f35683c78336f3ee52b2062a02f1641e811e818"}
+{"id": "validation_0205", "completion": "81 * 3 = 243\nFINAL: 243", "pred": 243, "expression_sha256": "00bb93d0b06df96fb8873b71dc605ae6c24c8798720e42f29b6d28b761a7a1a0"}
+{"id": "validation_0206", "completion": "69 - 50 = 19\nFINAL: 19", "pred": 19, "expression_sha256": "46b6df20b0fdbfc313e03314bb908c3540087a59d244f0dac47d3df3ff8eab15"}
+{"id": "validation_0207", "completion": "56 - 26 = 30\n30 * 5 = 150\nFINAL: 150", "pred": 150, "expression_sha256": "d5505bd6377507ed3633bc29eeef242eb9a9042419a79727cbd9893f8f23b8e8"}
+{"id": "validation_0208", "completion": "42 * 6 = 252\n252 - 35 = 217\n42 * 6 = 252\n252 * 10 = 2520\n2520 + 217 = 2737\nFINAL: 2737", "pred": 2737, "expression_sha256": "9df21726ffba9799ae5b8bafb5e2fb8d34e235d7dcc0bfe2942a0c0cbe600b5d"}
+{"id": "validation_0209", "completion": "18 * 5 = 90\n90 - 60 = 30\n18 * 2 = 36\n36 * 10 = 360\n360 + 30 = 390\nFINAL: 390", "pred": 390, "expression_sha256": "333b816bd7e2df0dc708210ea048e42027f328ea285016ae3a9416d26bc233f8"}
+{"id": "validation_0210", "completion": "64 - 44 = 20\nFINAL: 20", "pred": 20, "expression_sha256": "4235fb319f6e4e06ce4421dc93a88e93d98c57279aae6db0fca9126bf81611d2"}
+{"id": "validation_0211", "completion": "48 * 4 = 192\n192 - 67 = 125\n48 * 6 = 288\n288 * 10 = 2880\n2880 + 125 = 3005\nFINAL: 3005", "pred": 3005, "expression_sha256": "a13bd38c5ad2dbc7129e7c0a8baa8de9ec3b072b4c7b492a5521549290753c85"}
+{"id": "validation_0212", "completion": "47 * 0 = 0\n0 - 90 = -90\n47 * 7 = 329\n329 * 10 = 3290\n3290 - 90 = 3200\nFINAL: 3200", "pred": 3200, "expression_sha256": "02acfeabdd5fc0cd556226752a60a8fccb8e90f18b54d4b3afc34292adb71fdc"}
+{"id": "validation_0213", "completion": "61 - 31 = 30\nFINAL: 30", "pred": 30, "expression_sha256": "6459b8f77e5e16470ddec844c58ae7bbe27d34506cca40bf17cd481fbe615f7e"}
+{"id": "validation_0214", "completion": "59 - 54 = 5\nFINAL: 5", "pred": 5, "expression_sha256": "2a3bacceaf6c3708665e3734fb16a156d44dd408a13d0621a0e18273f7477479"}
+{"id": "validation_0215", "completion": "44 - 17 = 27\n27 * 9 = 243\nFINAL: 243", "pred": 243, "expression_sha256": "2287190c5e73a73f1b7c19895b74c2b74cb30d5fe30044ec93483e01903ce8c5"}
+{"id": "validation_0216", "completion": "38 - 23 = 15\n15 * 6 = 90\nFINAL: 90", "pred": 90, "expression_sha256": "8b17000664daa4877586498740d30779931bee5d71d742791ef3c6e68d1e03ad"}
+{"id": "validation_0217", "completion": "21 - 11 = 10\n10 * 5 = 50\nFINAL: 50", "pred": 50, "expression_sha256": "ff8dd044a1a2642964361a3e2e924e43b898d1206ed5e993eddbb9c14cd1f601"}
+{"id": "validation_0218", "completion": "5 * 6 = 30\n55 + 30 = 85\nFINAL: 85", "pred": 85, "expression_sha256": "117d974790eb6ac566a01a132f66e7e89274fddf46b35368685e995459e1d31a"}
+{"id": "validation_0219", "completion": "4 * 7 = 28\n82 + 28 = 110\nFINAL: 110", "pred": 110, "expression_sha256": "69295dc42286528105c54bb614cfc578df910df45b2e9261f77c1228e0855e05"}
+{"id": "validation_0220", "completion": "29 - 15 = 14\nFINAL: 14", "pred": 14, "expression_sha256": "893ccd01b86feafcb4d3b33cc8211a91efdaf6b76e0b82949df3608156cf1b9c"}
+{"id": "validation_0221", "completion": "28 * 6 = 168\n168 - 76 = 92\n28 * 7 = 196\n196 * 10 = 1960\n1960 + 92 = 2052\nFINAL: 2052", "pred": 2052, "expression_sha256": "8e84ab7b7a30da6a2eb8bd6bf219cc26cafcb6ca730ebee5669aa363a85cee28"}
+{"id": "validation_0222", "completion": "5 * 6 = 30\n21 + 30 = 51\nFINAL: 51", "pred": 51, "expression_sha256": "29c1648eded11223fe773a319ef5469601ce93a8d2d9c64b2c6281514ad6fed1"}
+{"id": "validation_0223", "completion": "92 - 45 = 47\nFINAL: 47", "pred": 47, "expression_sha256": "52d86c9a65f5a7bd4c458cbdb314f1458aefef6da1f0cfd8ef82c01dc09ac14b"}
+{"id": "validation_0224", "completion": "5 * 9 = 45\n56 + 45 = 101\nFINAL: 101", "pred": 101, "expression_sha256": "48bef9c1dc711ca43e2dc95f722061c86927215e236175bb92c4dbe9783f96ea"}
+{"id": "validation_0225", "completion": "88 - 85 = 3\nFINAL: 3", "pred": 3, "expression_sha256": "4c314c6dd8aa7a39520c65867dd4284857e9e632304243539a0f6a9c530c3739"}
+{"id": "validation_0226", "completion": "79 - 39 = 40\n40 * 6 = 240\nFINAL: 240", "pred": 240, "expression_sha256": "bc8aa7ed3b18ae0c89050277e35aa15ffe805a382ff738a9abdd3bab6a634754"}
+{"id": "validation_0227", "completion": "17 * 4 = 68\n68 - 81 = -13\n17 * 7 = 119\n119 * 10 = 1190\n1190 - 13 = 1177\nFINAL: 1177", "pred": 1177, "expression_sha256": "c25c4bd4a32d174cb0ddd22698724df77390050cbf6274c6ac4da2c3e991f267"}
+{"id": "validation_0228", "completion": "53 - 13 = 40\n40 * 9 = 360\nFINAL: 360", "pred": 360, "expression_sha256": "e8b74fa42ffe1a2e8cac69dbd16a20288d7fa7615930e3598649f73a18adc7b5"}
+{"id": "validation_0229", "completion": "96 - 91 = 5\nFINAL: 5", "pred": 5, "expression_sha256": "077dd783ab0eb6031b33d97e88cd81c1ac69a02f027aff3e2ad215fa0c5775f9"}
+{"id": "validation_0230", "completion": "12 + 58 = 70\nFINAL: 70", "pred": 70, "expression_sha256": "0a90bc358dafe05d6a27aae403bafd63c226de292ae13caf5ba6ada730611ee9"}
+{"id": "validation_0231", "completion": "84 - 50 = 34\n34 * 4 = 136\nFINAL: 136", "pred": 136, "expression_sha256": "a715631312ea038b3dbd4ca5a118b7c8520c327c659e625e9296e7603564109a"}
+{"id": "validation_0232", "completion": "14 + 33 = 47\nFINAL: 47", "pred": 47, "expression_sha256": "6f2863c915d1072a604937c2a89fcdc6601db40c4c496bde877393c16a60fe09"}
+{"id": "validation_0233", "completion": "81 - 45 = 36\n36 * 9 = 324\nFINAL: 324", "pred": 324, "expression_sha256": "fb7b42934879a076b0969a9bc535aebaf138f4c4c5691b3fc33904f30a221cf6"}
+{"id": "validation_0234", "completion": "15 * 5 = 75\n75 - 63 = 12\n15 * 1 = 15\n15 * 10 = 150\n150 + 12 = 162\nFINAL: 162", "pred": 162, "expression_sha256": "524105348299fe2fa00a5abb332fde0a7936485276903a1a3b52e277da51ed6c"}
+{"id": "validation_0235", "completion": "26 * 6 = 156\n156 - 69 = 87\n26 * 8 = 208\n208 * 10 = 2080\n2080 + 87 = 2167\nFINAL: 2167", "pred": 2167, "expression_sha256": "f5bfed0cc90959000b40a9292c36964d620cd71a0da2dbac505bb2daf39f97c0"}
+{"id": "validation_0236", "completion": "45 - 40 = 5\nFINAL: 5", "pred": 5, "expression_sha256": "fe03e5034ce5a733b34031913293f697606f9993c3a83684d06248c31e4393ff"}
+{"id": "validation_0237", "completion": "15 + 68 = 83\nFINAL: 83", "pred": 83, "expression_sha256": "067775cd71cef5429c9ce2e110fc8ebc45dff7176729234b67e557e2ecb2b2d6"}
+{"id": "validation_0238", "completion": "29 * 2 = 58\n58 - 43 = 15\n29 * 5 = 145\n145 * 10 = 1450\n1450 + 15 = 1465\nFINAL: 1465", "pred": 1465, "expression_sha256": "e91de52c02bf74f59f2aeb354c244189dc825ff55756740a86d6aacfc4d54afd"}
+{"id": "validation_0239", "completion": "26 * 4 = 104\nFINAL: 104", "pred": 104, "expression_sha256": "6be47aac500e8a63a3e1cf9e54265ce3283348f3df4e1a47e236b26ac4a1dfc9"}
+{"id": "validation_0240", "completion": "27 + 65 = 92\nFINAL: 92", "pred": 92, "expression_sha256": "08cb5bfa914375c8a9546aa61efc9b1a47eb9fd6f459f80a470ebc008065c4e8"}
+{"id": "validation_0241", "completion": "81 - 62 = 19\n19 * 2 = 38\nFINAL: 38", "pred": 38, "expression_sha256": "8fe0324f9dc001874b6501422db6c5c766d07c79d639f8ed1e719878ded1cae6"}
+{"id": "validation_0242", "completion": "47 * 3 = 141\nFINAL: 141", "pred": 141, "expression_sha256": "2dc533ec205aaa9ec8662699a259a8a75eace888da1fbaadface6a1ffa696d43"}
+{"id": "validation_0243", "completion": "40 + 71 = 111\nFINAL: 111", "pred": 111, "expression_sha256": "2ab012a1beea5fabb94fee96866234f524368261a5e10a4ec61a293086783042"}
+{"id": "validation_0244", "completion": "28 * 6 = 168\n168 - 56 = 112\n28 * 4 = 112\n112 * 10 = 1120\n1120 + 112 = 1232\nFINAL: 1232", "pred": 1232, "expression_sha256": "ba4df20ba52640258499d60b3c1f79dfc069430af439b2c9d5898391224d18d4"}
+{"id": "validation_0245", "completion": "26 + 81 = 107\nFINAL: 107", "pred": 107, "expression_sha256": "be60c41d8771b30cf3e33821b278f5a879a5b5087fdedd336f53057415aa4a37"}
+{"id": "validation_0246", "completion": "65 - 49 = 16\nFINAL: 16", "pred": 16, "expression_sha256": "6e3a999b513a330d2da4114ed70b4f5a3f8c8c6b83eaac8ab1cacb17412bc865"}
+{"id": "validation_0247", "completion": "10 * 5 = 50\n50 - 92 = -42\n10 * 8 = 80\n80 * 10 = 800\n800 - 42 = 758\nFINAL: 758", "pred": 758, "expression_sha256": "cf6213060f3a4e3bc788d01999e6349accee2d740bfc83a637b3d317e166dc42"}
+{"id": "validation_0248", "completion": "70 * 7 = 490\n490 - 34 = 456\n70 * 8 = 560\n560 * 10 = 5600\n5600 + 456 = 6056\nFINAL: 6056", "pred": 6056, "expression_sha256": "d130f7b0d44ba314759869cde5ff33287793649330ba8dfd611b74891d342c25"}
+{"id": "validation_0249", "completion": "72 - 41 = 31\n31 * 5 = 155\nFINAL: 155", "pred": 155, "expression_sha256": "6f7fc84ad2d8255874e1a25b625f6c85a01d49b8df64c2a006a20dda8e3f4159"}
+{"id": "validation_0250", "completion": "28 - 16 = 12\nFINAL: 12", "pred": 12, "expression_sha256": "62888cdccf8a63bc8bf4bf647f3446168e95fe6002551d7af9f3ed11228dc5f8"}
+{"id": "validation_0251", "completion": "60 - 40 = 20\nFINAL: 20", "pred": 20, "expression_sha256": "3efb8d20469594c9b6506ebba2316426d4f3e4385692b8f732d33f316c8549da"}
+{"id": "validation_0252", "completion": "90 - 80 = 10\nFINAL: 10", "pred": 10, "expression_sha256": "1b0c2f43acae220471816a02bcced4afe3672b48fe18feb8c43ede6314e51bb2"}
+{"id": "validation_0253", "completion": "4 * 7 = 28\n32 + 28 = 60\nFINAL: 60", "pred": 60, "expression_sha256": "5b9e11769bc2bcf21c8466f75c07ea7c21eb7bd75ce58b3e467b47c9078c2b2d"}
+{"id": "validation_0254", "completion": "24 - 17 = 7\nFINAL: 7", "pred": 7, "expression_sha256": "81725a3845cb55be62aafea90c9ffcf0a6908ea4c2af1d8cdc381a5026aff95b"}
+{"id": "validation_0255", "completion": "17 - 10 = 7\nFINAL: 7", "pred": 7, "expression_sha256": "f6fc08e47195d1636ea2690b26a0dc69c431fa5d6c66f54bc17ac9d56e6bd9ab"}
+{"id": "validation_0256", "completion": "36 * 8 = 288\nFINAL: 288", "pred": 288, "expression_sha256": "44f7dd61ef4acc670c584c6e70bf86717c387b7ac88ea3ae19e879e4d3f1ac59"}
+{"id": "validation_0257", "completion": "29 + 49 = 78\nFINAL: 78", "pred": 78, "expression_sha256": "4a86ba66affc810c338a29719c85a892b524fe02e53684249c215b5714725e5b"}
+{"id": "validation_0258", "completion": "49 + 96 = 145\nFINAL: 145", "pred": 145, "expression_sha256": "f60af1ae356911c453f4c68ee71edcc9bd09c11c9cdfc820a0aa5be9574df616"}
+{"id": "validation_0259", "completion": "73 - 30 = 43\n43 * 7 = 301\nFINAL: 301", "pred": 301, "expression_sha256": "7b5d225ce0dc791d3d79fc8f1334c51d24fe89c998013ffc8e1d3ec0e7731472"}
+{"id": "validation_0260", "completion": "56 * 6 = 336\nFINAL: 336", "pred": 336, "expression_sha256": "8fff1fbdfa0a728b1ecacba74d0e5dae0208cb8d9c9af60ed32e6edce5136367"}
+{"id": "validation_0261", "completion": "4 * 9 = 36\n35 + 36 = 71\nFINAL: 71", "pred": 71, "expression_sha256": "e191c072b8a15a455bd9df52c4c26b16786dea394c4f72673a2aca1fe6e4a136"}
+{"id": "validation_0262", "completion": "37 - 29 = 8\nFINAL: 8", "pred": 8, "expression_sha256": "be3ae3372e4903f2503915d066bc9a6cc9a8304f60ea36c3464b25f4c5cfba83"}
+{"id": "validation_0263", "completion": "40 * 3 = 120\n120 - 15 = 105\n40 * 9 = 360\n360 * 10 = 3600\n3600 + 105 = 3705\nFINAL: 3705", "pred": 3705, "expression_sha256": "36b073e8c54985c61525ed70926631e42b357a3870cfa8de0b12cfb04674d0a0"}
+{"id": "validation_0264", "completion": "3 * 9 = 27\n83 + 27 = 110\nFINAL: 110", "pred": 110, "expression_sha256": "c6854c0cb60e7057775e78f7afbf1c320172cf6acb9adf06c1401d37dab29c4a"}
+{"id": "validation_0265", "completion": "41 - 19 = 22\n22 * 5 = 110\nFINAL: 110", "pred": 110, "expression_sha256": "3a95d49205334f66accd08558b1f23722d862e6b4ccf8a12fe9822bea42d95d7"}
+{"id": "validation_0266", "completion": "27 * 7 = 189\nFINAL: 189", "pred": 189, "expression_sha256": "df810ab0cd355643289351d55d88e1a46497dfd2115a32881a3f48ae4fbdf0e5"}
+{"id": "validation_0267", "completion": "84 - 61 = 23\nFINAL: 23", "pred": 23, "expression_sha256": "9e3751641d02ca4d69f3bf97a12069e41c0bc9e61498b1ca56dac3d71428f2ed"}
+{"id": "validation_0268", "completion": "27 * 1 = 27\n27 - 58 = -31\n27 * 7 = 189\n189 * 10 = 1890\n1890 - 31 = 1859\nFINAL: 1859", "pred": 1859, "expression_sha256": "d20bd29676baeb84166f9c91f11c2f6f4323af85c189437596891bf8a6e8ca94"}
+{"id": "validation_0269", "completion": "68 - 15 = 53\n53 * 5 = 265\nFINAL: 265", "pred": 265, "expression_sha256": "4968b7d5a7882efaf77fa14ac9f2e8b8f75f8c23a913afdbcc56da9164195384"}
+{"id": "validation_0270", "completion": "29 + 56 = 85\nFINAL: 85", "pred": 85, "expression_sha256": "721705ac85f3c0a3fdac1145a40123a5306f65be83dd8f7f24c3816e1dcdd4d3"}
+{"id": "validation_0271", "completion": "31 + 86 = 117\nFINAL: 117", "pred": 117, "expression_sha256": "6b8365cadae05e9288a52433574539793051993664bc91a68a53dade4634b45c"}
+{"id": "validation_0272", "completion": "66 - 26 = 40\n40 * 8 = 320\nFINAL: 320", "pred": 320, "expression_sha256": "65dc8b7a0a8c7577b46dce22cf78741a2c2e0b552dd5ccb225ebbee55246367f"}
+{"id": "validation_0273", "completion": "3 * 4 = 12\n25 + 12 = 37\nFINAL: 37", "pred": 37, "expression_sha256": "57d1c9b7476ecd43505255dd147d49130f8565ec01e0a75d8cd1f1c4030c31e6"}
+{"id": "validation_0274", "completion": "11 + 88 = 99\nFINAL: 99", "pred": 99, "expression_sha256": "584fb955edb2298e42a757d2653e2c057ca8553c48baefd76d35d739c43870f0"}
+{"id": "validation_0275", "completion": "3 * 4 = 12\n53 + 12 = 65\nFINAL: 65", "pred": 65, "expression_sha256": "64a41b60cc870a596ad3a2a24d883ed57dcb5d1b85206b83e6af24e80831ca24"}
+{"id": "validation_0276", "completion": "10 * 4 = 40\nFINAL: 40", "pred": 40, "expression_sha256": "f1fbd7f8e686ee0db82ce2bab59960c9c15cabe9b16b7f2ed243d31a3144d5ff"}
+{"id": "validation_0277", "completion": "67 - 57 = 10\n10 * 8 = 80\nFINAL: 80", "pred": 80, "expression_sha256": "6b8b8566224469f959fb2982354eb2c32553656e340dac9b32975208d74fbba3"}
+{"id": "validation_0278", "completion": "3 * 4 = 12\n61 + 12 = 73\nFINAL: 73", "pred": 73, "expression_sha256": "d04df089bb0a390b2bf01c10cf8ff679eb9a82191df298166792c5bdf621bf94"}
+{"id": "validation_0279", "completion": "59 * 2 = 118\n118 - 55 = 63\n59 * 7 = 413\n413 * 10 = 4130\n4130 + 63 = 4193\nFINAL: 4193", "pred": 4193, "expression_sha256": "60b892bd40f01fcda4c191479a95d56dae4a3aa4696950408fca6dc6e7c182e0"}
+{"id": "validation_0280", "completion": "3 * 3 = 9\n57 + 9 = 66\nFINAL: 66", "pred": 66, "expression_sha256": "2e8dd55dae6ecb1c63dd0b5358082d0539f19d0fa7095c8a1c7034d729fe5b8b"}
+{"id": "validation_0281", "completion": "44 - 31 = 13\nFINAL: 13", "pred": 13, "expression_sha256": "a3bb80f9c38de4e574ec08621ee2d2912b258f59250b9b8d3743fab45bc0e340"}
+{"id": "validation_0282", "completion": "90 - 19 = 71\nFINAL: 71", "pred": 71, "expression_sha256": "b75a8b2e7e99faf49ddf6723fdc116f7e67a775d3e9a5565a6a5fa642473f49a"}
+{"id": "validation_0283", "completion": "52 + 86 = 138\nFINAL: 138", "pred": 138, "expression_sha256": "7606753af0929940247a2f14318db2d619b8dc63803c17dd92e224fa5790ea64"}
+{"id": "validation_0284", "completion": "3 * 8 = 24\n44 + 24 = 68\nFINAL: 68", "pred": 68, "expression_sha256": "94c80eb9359c88d5fa7da62c28aeb70120a3b09ec60060dcdd5e1c0bf0be6cdb"}
+{"id": "validation_0285", "completion": "21 + 93 = 114\nFINAL: 114", "pred": 114, "expression_sha256": "9a43f53ddb811159c6e9243327bbd0f420734f3129df93697c62fe4d68ec5ca5"}
+{"id": "validation_0286", "completion": "65 * 5 = 325\n325 - 10 = 315\n65 * 8 = 520\n520 * 10 = 5200\n5200 + 315 = 5515\nFINAL: 5515", "pred": 5515, "expression_sha256": "6b8e2a0652b99cd2afd7a5838bd2a1729b2d003f4b3d3806883fc6a8bce56350"}
+{"id": "validation_0287", "completion": "42 * 4 = 168\nFINAL: 168", "pred": 168, "expression_sha256": "f4bee06c4ae37b19c38a2c2cc41b1be206574cc28dcef2ebddeae07df97f103b"}
+{"id": "validation_0288", "completion": "83 * 2 = 166\nFINAL: 166", "pred": 166, "expression_sha256": "7a8f3b457c4e7cf4a4d2b682e9d96113b765df5d87bb9155671d0beb18181816"}
+{"id": "validation_0289", "completion": "16 * 6 = 96\nFINAL: 96", "pred": 96, "expression_sha256": "a44f1ce5751410b6008205435ae9e4d81fd139b2cb9947bd7ce2e4423b95502d"}
+{"id": "validation_0290", "completion": "4 * 5 = 20\n87 + 20 = 107\nFINAL: 107", "pred": 107, "expression_sha256": "f5438743e63a1c188305e40e50edd3a112550250ed5b1deb57d3fc6f4dcbeeb7"}
+{"id": "validation_0291", "completion": "36 * 4 = 144\nFINAL: 144", "pred": 144, "expression_sha256": "aef56c615cf0798bd43d7c2b968c16fedd1d36217a6cda2ceb0496ea8194d662"}
+{"id": "validation_0292", "completion": "73 - 61 = 12\nFINAL: 12", "pred": 12, "expression_sha256": "cafc5045f5f1c70be517f7114cca22ac0b997d35df140a9b369d466476e8ff2e"}
+{"id": "validation_0293", "completion": "53 * 2 = 106\nFINAL: 106", "pred": 106, "expression_sha256": "ba7f144bd0d648b81f96ff2c48a9cd273feb8042fade106c616b3eab6be80c42"}
+{"id": "validation_0294", "completion": "11 + 35 = 46\nFINAL: 46", "pred": 46, "expression_sha256": "158200b8e729e6011d396503e5f323e6b6ef1e8feaf66f4e139731cc9524983f"}
+{"id": "validation_0295", "completion": "94 * 2 = 188\nFINAL: 188", "pred": 188, "expression_sha256": "cbb2caa835b7945279df1f2d8d0f712f5c46296d19d0df341d75c7f529fdfcf3"}
+{"id": "validation_0296", "completion": "58 - 13 = 45\nFINAL: 45", "pred": 45, "expression_sha256": "1abfb6219165f8757f09965ba51006c8ce52c84273465bc26470691bce4e4613"}
+{"id": "validation_0297", "completion": "83 - 65 = 18\nFINAL: 18", "pred": 18, "expression_sha256": "d2f5a073b66463f4b5fcb1b3d2e3da2bf46c49f41f3e0731059d54eb5f1e0008"}
+{"id": "validation_0298", "completion": "72 * 6 = 432\nFINAL: 432", "pred": 432, "expression_sha256": "10531ba1a1b8a52a885360094fbf5fdf3ff12f6af5c95ace0ac72bffc9115453"}
+{"id": "validation_0299", "completion": "69 + 75 = 144\nFINAL: 144", "pred": 144, "expression_sha256": "5a92f395b42dc2a4018ab93828e760787027edb230154447857aca1454281fc6"}
