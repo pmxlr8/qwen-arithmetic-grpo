@@ -79,6 +79,12 @@ Early moves the subtraction to the tens product before adding the ones product. 
 
 ![GRPO reward and validation accuracy for both finalists](figures/reward.png)
 
+## Secondary experiment on adapter placement
+
+Run `bash placement.sh` for the four combinations in the sensitivity study, or `bash placement.sh units qv` for a single configuration. All four use seed 113 and 80 GRPO steps with a peak learning rate of 0.000009. The query/value adapter has rank 12 and alpha 24. The query/value/output adapter uses rank 8 and alpha 16. This compares two allocations of the parameter budget. Rank and placement both change.
+
+The [recorded logs and predictions](metrics/placement/) support the secondary table in the notebook. Validation scores clustered between 297 and 299 out of 300 even though accuracy across 100 reserved products ranged from 83 to 92. These models are diagnostic runs only.
+
 ## Files and checks
 
 - The root CSV and `early/submission.csv` retain the original CSV line endings. Git preserves these bytes through `.gitattributes`.
