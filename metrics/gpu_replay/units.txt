@@ -1,0 +1,10 @@
+LoRA (trainable) parameters in adapter: 884,736
+validation accuracy overall: 0.9967
+  easy: 1.0000
+  hard: 0.9900
+  medium: 1.0000
+format rate: 1.0
+wrote 300 predictions to replay/validation.csv
+LoRA (trainable) parameters in adapter: 884,736
+wrote 600 predictions to replay/submission.csv
+Submission matches byte for byte.

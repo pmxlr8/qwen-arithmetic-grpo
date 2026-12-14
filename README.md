@@ -24,6 +24,8 @@ bash replay_early.sh
 
 Each script loads the corresponding included adapter for validation and test inference, prints the parameter count and validation accuracy by difficulty, and compares the new test CSV byte for byte with the scored file. Replay writes to `replay/` and makes no Kaggle submission. Each script sets **`--prompt working`** explicitly. Running the prediction script with its default prompt changes the experiment. Use the same GPU type, batch size of 50, precision and library versions to minimize numerical differences.
 
+We ran both scripts in a fresh Kaggle session on one Tesla T4. All four regenerated CSV files (validation and test for each entry) matched the originals byte for byte. The [replay record](metrics/gpu_replay.json) lists the library versions and file hashes, and the [replay output](metrics/gpu_replay/) shows the printed parameter count and validation accuracy.
+
 The [executed notebook](verification.ipynb) is a separate check using saved outputs. It counts LoRA parameters from the checkpoint, verifies the 600 test IDs and file hash, re-parses validation completions, checks the baselines and reserved questions, plots training curves and shows a success and a failure. It scores the saved SFT predictions row by row and checks them against the training logs. To rerun these checks on CPU, install Jupyter and Matplotlib in the notebook environment and open the notebook from this directory.
 
 ```bash
@@ -68,7 +70,7 @@ python src/predict.py --prompt working --adapter train_output/product_units/best
 ### Units and FlipUnits
 
 1. Freeze Qwen2.5-0.5B-Instruct. Fit rank-8 LoRA with alpha 16 on query, value and output projections. Reserve 200 of the 1,800 original training questions using seed 2513. Both methods use the same remaining 1,600 for optimization.
-2. Teach short worked responses on the supplied training rows. The [training formatter](src/train_working.py) computes intermediate steps inside a response and uses the original answer for its final line. For a two-digit product followed by subtraction, Units splits the right factor, subtracts from the ones product and adds the scaled tens product. FlipUnits changes just the factor being split. Both use the same fixed prompt. Train for two epochs, learning rate 0.0001, batch 16, microbatch 4, with three copies of each long product per epoch.
+2. Teach short worked responses on the supplied training rows. The [training formatter](src/train_working.py) builds each SFT target from one training row. It computes the intermediate values with Python arithmetic from the training expression and copies the provided answer to the final line. It runs only to build SFT data and is never imported at inference. For a two-digit product followed by subtraction, Units splits the right factor, subtracts from the ones product and adds the scaled tens product. FlipUnits changes just the factor being split. Both use the same fixed prompt. Train for two epochs, learning rate 0.0001, batch 16, microbatch 4, with three copies of each long product per epoch.
 3. Run 100 steps of GRPO, group size 8, batch 16, temperature 1.25, 10 warmup steps and a cosine schedule with peak learning rate 0.000012 and zero KL coefficient. Long products have weight 9. The supplied reward gives 1 for a correct answer, 0.1 for a well-formatted wrong answer and 0 for invalid formatting. If every sampled answer gets the same reward, the group contributes no relative reward signal.
 4. Evaluate every 20 steps. Require a GRPO update, choose by validation accuracy, use fitted training product accuracy to break ties and keep the earlier step on an exact tie. Both runs selected step 20. Units scored 194/200 on the reserve (94/100 long products) and FlipUnits scored 193/200 (93/100). These 200 examples helped compare methods, so they also count as development data.
 5. At inference the model gets one fixed zero-shot prompt and generates once, greedily, for up to 128 tokens. The unchanged [course parser](src/reward.py) extracts the final integer. The response formatter runs only during supervised training. No calculator, answer lookup or postprocessing corrects predictions.
@@ -78,6 +80,27 @@ python src/predict.py --prompt working --adapter train_output/product_units/best
 Early moves the subtraction to the tens product before adding the ones product. Its SFT settings match Units. Its GRPO run uses 120 steps, temperature 1.15, a peak learning rate of 0.000015 and evaluations every 30 updates. It kept step 90. Early also solved 194/200 reserved questions, with 95/100 products and 99/100 others. Each finalist solved four reserved questions missed by the other. The different GRPO schedule makes Early an alternative design. Use Units versus FlipUnits for the controlled experiment.
 
 ![GRPO reward and validation accuracy for both finalists](figures/reward.png)
+
+## Earlier GRPO-only runs
+
+Section 4 of the report describes the runs before the SFT warm start. They used GRPO alone with a fixed few-shot prompt, rank-8 LoRA on query, value and output projections, and all 1,800 training rows. The prompts are in [src/common.py](src/common.py). `chat` gives seven worked examples as earlier chat turns, and `chat_bal` changes two of them so that half of the example subtractions need no borrow.
+
+| Prompt | Training | Validation / 300 | Public / 180 |
+|---|---|---:|---:|
+| `shots` (examples in one message) | GRPO, 2 stages | 285 | 171 |
+| `chat` | none (frozen) | 281 | — |
+| `chat` | GRPO, 2 stages | 298 | 174 |
+| `chat_bal` | product curriculum on the previous adapter | 298 | 175 |
+
+The two-stage `chat` run used these commands, run from the repository root with the course CSVs in `data/`:
+
+```bash
+python src/grpo.py --prompt chat --steps 300 --lr 3e-5 --hard_weight 2 --eval_every 25 --out train_output/grpo1_c
+python src/rft_sample.py --prompt chat --adapter train_output/grpo1_c/best_adapter --n 8 --temperature 0.8 --seed 3 --out train_output/ra_c.jsonl
+python src/grpo.py --prompt chat --init_adapter train_output/grpo1_c/best_adapter --drop_solved train_output/ra_c.jsonl --steps 300 --G 16 --lr 1e-5 --eval_every 25 --out train_output/grpo2_c
+```
+
+The first stage repeats hard questions twice. The sampling step draws eight completions per training question, and the second stage drops the questions whose eight completions were all correct. These runs show that GRPO cannot reinforce a procedure the model never samples: with `shots`, none of 2,400 sampled long-product completions wrote both partial products.
 
 ## Secondary experiment on adapter placement
 

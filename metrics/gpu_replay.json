@@ -1,0 +1,46 @@
+{
+  "environment": {
+    "torch": "2.11.0+cu130",
+    "transformers": "4.52.4",
+    "trl": "0.18.1",
+    "peft": "0.15.2",
+    "datasets": "3.6.0",
+    "accelerate": "1.7.0",
+    "tokenizers": "0.21.4",
+    "huggingface_hub": "0.36.2",
+    "safetensors": "0.8.0",
+    "numpy": "2.1.3",
+    "python": "3.13.16",
+    "cuda": "13.0",
+    "gpu": "Tesla T4"
+  },
+  "methods": {
+    "units": {
+      "seconds": 118.14,
+      "exit_code": 0,
+      "adapter": "449d5ad5c04da28f521013541c2eac712f6ab12a7a1941cdf5b63d0c399ce36b",
+      "submission.csv": {
+        "sha256": "304d45afb8997222723c045266139f6117637e5284d616f1c0d3e3e22d2d74f9",
+        "match": true
+      },
+      "validation.csv": {
+        "sha256": "6c3e0b9be39761252d4b784920cce4ca62af29bb1aa533f1ceae6f4bc14d0b38",
+        "match": true
+      }
+    },
+    "early": {
+      "seconds": 87.43,
+      "exit_code": 0,
+      "adapter": "ce418104ce4bbbc8378a2c8d24e785871f10a11b10adb8044dccfe36db26671f",
+      "submission.csv": {
+        "sha256": "d9efd7c223e302ddccce40c694a57654f045204e7431d24cd6c2308a1fd37f09",
+        "match": true
+      },
+      "validation.csv": {
+        "sha256": "20b5876f2f53d263390269b80a80b28feb6808ed594b4c3a89af6a9de1186d6f",
+        "match": true
+      }
+    }
+  },
+  "predict_sha256": "af811efdd24696a444483153c40dd1aee284960d3d5bf52bd801e151e5b428fe"
+}
