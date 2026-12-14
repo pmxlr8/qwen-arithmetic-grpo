@@ -1,8 +1,8 @@
 # Teaching a small language model to do arithmetic
 
-NYU Deep Learning, Fall 2026 · Project 2 · Team pm_xlr8
+NYU Deep Learning, Fall 2026 · Project 2 · Team DoDo2
 
-Our two selected entries both scored **0.98888** (178/180) on the public portion of the [class competition](https://www.kaggle.com/competitions/nyu-dl-f26-project-2). They were trained and scored independently.
+Our two selected entries both scored **0.98888** (178/180) on the public portion of the [class competition](https://www.kaggle.com/competitions/nyu-dl-f26-project-2). They were trained and scored independently. On the 420 private questions, Units scored **0.99047** (416/420) and Early scored **0.98809** (415/420). The team placed 44th of 75 on the private leaderboard.
 
 | Final | Kaggle ID | Checkpoint | Predictions | Run record | Fresh verification |
 |---|---:|---|---|---|---|
